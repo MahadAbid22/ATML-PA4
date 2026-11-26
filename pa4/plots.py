@@ -118,6 +118,25 @@ def recall(root, out):
     fig.colorbar(color, ax=axis, label="Accuracy (%)")
     save(fig, out, "recall_distance_load")
 
+    fig, axes = plt.subplots((len(groups) + 3) // 4, 4, figsize=(13, 2.5 * ((len(groups) + 3) // 4)),
+                             squeeze=False, layout="constrained")
+    for axis, ((kind, k, training_regime), group) in zip(axes.flat, groups.items()):
+        steps = [row["step"] for row in group[0]["development"]]
+        for regime, color in zip(("near", "mixed", "far"), ("tab:blue", "tab:orange", "tab:green")):
+            accuracy = []
+            for run in group:
+                selected = [next(cell for cell in row["evaluation"] if cell["K"] == k and cell["regime"] == regime)
+                            for row in run["development"]]
+                accuracy.append([100 * cell["correct"] / cell["count"] for cell in selected])
+            mean, spread = np.mean(accuracy, axis=0), np.std(accuracy, axis=0)
+            axis.plot(steps, mean, color=color, marker=".", label=regime)
+            axis.fill_between(steps, np.clip(mean - spread, 0, 100), np.clip(mean + spread, 0, 100), color=color, alpha=.15)
+        axis.set(title=f"{kind} K={k} {training_regime}", xlabel="Optimizer updates", ylabel="Dev accuracy (%)", ylim=(0, 100))
+    for axis in list(axes.flat)[len(groups):]:
+        axis.axis("off")
+    axes[0, 0].legend(fontsize=8)
+    save(fig, out, "recall_learning_curves")
+
 
 def training(root, out):
     records = [load(path) for path in sorted(root.glob("*/training.json"))]

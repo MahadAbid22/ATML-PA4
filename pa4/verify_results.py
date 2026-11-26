@@ -36,6 +36,14 @@ def main():
         name = method if level is None else f"{method}_{level}"
         folder = f"{task1}/{name}"
         record = check(f"{folder}/summary.json")
+        if record and method.startswith("P"):
+            expect(folder + " assigned pruned weights", sum(row["assigned_zeros"] for row in record["projections"]),
+                   round(level * record["eligible_weights"]))
+        if record and method == "Q3":
+            budget_path = RESULTS / task1 / f"Q2_{level}" / "summary.json"
+            if budget_path.is_file():
+                budget = json.loads(budget_path.read_text(encoding="utf-8"))["packed_model_bytes_estimate"]
+                expect(folder + " matched packed budget", record["packed_model_bytes_estimate"] <= budget, True)
         failure = RESULTS / folder / "failure.json"
         if failure.is_file() and record is None:
             recorded_failures.append(check(f"{folder}/failure.json"))
@@ -73,32 +81,58 @@ def main():
         cases = check(path)
         if cases is not None:
             expect(path + " policies", sorted(row["policy"] for row in cases), sorted(POLICIES))
+            for row in cases:
+                expect(path + " teacher-forced KL length", len(row["teacher_forced_logit_kl_by_token"]), row["answer_tokens"])
+                if row["policy"].startswith("int4_"):
+                    expect(path + " INT4 bytes", row["stored_context_bytes"], row["context_budget_bytes"])
+                elif row["policy"] != "fp16":
+                    expect(path + " compressed-cache budget", row["stored_context_bytes"] <= row["context_budget_bytes"], True)
+                elif case["id"].endswith("-00"):
+                    expect(path + " full-retention control", "full_retention_control" in row, True)
 
     task3 = "task3/full"
     trial = check("task3/markov_validation.json")
     if trial:
-        expect("task3 Markov trials", trial["trials"], 100_000)
-        expect("task3 Markov test decisions", trial["exact"]["p_value"] >= .01 > trial["wrong_rejection_distribution"]["p_value"], True)
+        expect("task3/markov_validation.json trials", trial["trials"], 100_000)
+        expect("task3/markov_validation.json test decisions", trial["exact"]["p_value"] >= .01 > trial["wrong_rejection_distribution"]["p_value"], True)
     check(f"{task3}/cache_validation.json")
     check(f"{task3}/teacher_pool_cost.json")
     check(f"{task3}/off_6304_unmerged/speed_summary.json")
+    prompts = workloads()
+    prompt_ids = {row[0] for row in prompts}
     required = {(g, r) for g in (2, 4) for r in (0, 1)}
-    for model in model_keys(False):
+    drafts = model_keys(False)
+    banks = {"teacher", "original_draft", "exact_spec_original_gamma4", *drafts[1:]}
+    original_keys = None
+    for model in drafts:
         folder = f"{task3}/{model}"
         if model != "original":
             train = check(f"{folder}/training.json")
             if train:
                 expect(folder + " quotas", train["quotas"], {"math": 30_000, "short": 10_000})
                 expect(folder + " teacher-scored tokens", sum(x["tokens_this_update"] for x in train["updates"]), 40_000)
+            rollouts = check(f"{folder}/rollouts.jsonl.gz")
+            if rollouts is not None:
+                for domain, tokens in (("math", 30_000), ("short", 10_000)):
+                    expect(folder + f" {domain} rollout quota", sum(row["teacher_scored_tokens"] for row in rollouts if row["domain"] == domain), tokens)
         check(f"{folder}/speed_summary.json")
         check(f"{folder}/target_vs_exact_prefix_control.json")
-        check(f"{folder}/agreement.jsonl.gz")
+        agreement = check(f"{folder}/agreement.jsonl.gz")
+        if agreement is not None:
+            keys = {(row["bank"], row["prompt_id"], row["position"]) for row in agreement}
+            expect(folder + " unique prefix positions", len(keys), len(agreement))
+            expect(folder + " evaluated prefix banks", sorted({key[0] for key in keys}), sorted(banks))
+            if model == "original":
+                original_keys = keys
+            elif original_keys is not None:
+                expect(folder + " identical frozen prefix IDs", keys == original_keys, True)
         answers = check(f"{folder}/answer_quality.jsonl.gz")
         if answers is not None:
             expect(folder + " answer-quality prompts", len(answers), 120)
+            expect(folder + " answer-quality prompt IDs", sorted({row["id"] for row in answers}), sorted(prompt_ids))
         diagnostic = 0
         prompt_files = 0
-        for prompt_id, _, _, _ in workloads():
+        for prompt_id, _, _, _ in prompts:
             path = f"{folder}/speed/{prompt_id}.jsonl.gz"
             rows = check(path)
             if rows is not None:
