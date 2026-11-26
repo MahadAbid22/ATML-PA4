@@ -1,0 +1,28 @@
+{
+  "target": {
+    "dtype": "torch.float16",
+    "prefill_max_abs_probability_error": 0.012401014566421509,
+    "prefill_max_tv": 0.012420197017490864,
+    "prefill_tv_tolerance": 0.03,
+    "crop_replay_max_abs_probability_error": 0.0
+  },
+  "draft": {
+    "dtype": "torch.float16",
+    "prefill_max_abs_probability_error": 0.009271353483200073,
+    "prefill_max_tv": 0.01101682335138321,
+    "prefill_tv_tolerance": 0.03,
+    "crop_replay_max_abs_probability_error": 0.0
+  },
+  "draft_fp32_control": {
+    "dtype": "torch.float32",
+    "prefill_max_abs_probability_error": 6.124377250671387e-06,
+    "prefill_max_tv": 8.069741852523293e-06,
+    "prefill_tv_tolerance": 0.0001,
+    "crop_replay_max_abs_probability_error": 0.0
+  },
+  "full_acceptance_bonus": true,
+  "one_token_round": true,
+  "eos": true,
+  "padding": true,
+  "warm_setup_seconds": 2.361902715987526
+}

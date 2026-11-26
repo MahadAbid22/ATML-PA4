@@ -1,0 +1,180 @@
+{
+  "comparison": "independent histories at common prompt IDs and response positions",
+  "rows": [
+    {
+      "domain": "familiar",
+      "position_bin": "1-64",
+      "paired_prompts": 30,
+      "common_prompt_positions": 111,
+      "exact_spec_minus_teacher": {
+        "forward_kl": -0.025343287095659656,
+        "reverse_kl": -0.027313622275213927,
+        "tv": -0.011968835731917975,
+        "greedy_agreement": 0.0,
+        "expected_acceptance": 0.01196883605407165
+      },
+      "prompt_bootstrap_ci95": {
+        "forward_kl": [
+          -0.08557139870990087,
+          0.03165616841378526
+        ],
+        "reverse_kl": [
+          -0.08870781850926598,
+          0.026380765868502094
+        ],
+        "tv": [
+          -0.04429423382672289,
+          0.022280047752769854
+        ],
+        "greedy_agreement": [
+          -0.05208559782608696,
+          0.047628571428571374
+        ],
+        "expected_acceptance": [
+          -0.022280044372786176,
+          0.044294231054099145
+        ]
+      }
+    },
+    {
+      "domain": "math",
+      "position_bin": "1-64",
+      "paired_prompts": 60,
+      "common_prompt_positions": 959,
+      "exact_spec_minus_teacher": {
+        "forward_kl": 0.0027823339211040447,
+        "reverse_kl": 0.013627291776022885,
+        "tv": 0.004152686811925878,
+        "greedy_agreement": -0.01251303441084463,
+        "expected_acceptance": -0.004152686988723166
+      },
+      "prompt_bootstrap_ci95": {
+        "forward_kl": [
+          -0.028547175525938665,
+          0.03158615953799085
+        ],
+        "reverse_kl": [
+          -0.025042132826210328,
+          0.05230275153913265
+        ],
+        "tv": [
+          -0.012970537385758625,
+          0.020069473179966112
+        ],
+        "greedy_agreement": [
+          -0.04044518227473159,
+          0.018771024122931395
+        ],
+        "expected_acceptance": [
+          -0.020069475156491108,
+          0.012970537783905091
+        ]
+      }
+    },
+    {
+      "domain": "math",
+      "position_bin": "65-192",
+      "paired_prompts": 56,
+      "common_prompt_positions": 131,
+      "exact_spec_minus_teacher": {
+        "forward_kl": -0.00203812211836315,
+        "reverse_kl": -0.0153725611556427,
+        "tv": -0.007229419006627813,
+        "greedy_agreement": 0.007633587786259542,
+        "expected_acceptance": 0.007229419609972539
+      },
+      "prompt_bootstrap_ci95": {
+        "forward_kl": [
+          -0.07720838246068532,
+          0.06687189886162927
+        ],
+        "reverse_kl": [
+          -0.10848079005098381,
+          0.07577209537916343
+        ],
+        "tv": [
+          -0.04859278849790311,
+          0.03202857282899754
+        ],
+        "greedy_agreement": [
+          -0.06557676199593156,
+          0.08196721311475409
+        ],
+        "expected_acceptance": [
+          -0.03202857293366231,
+          0.04859278967433209
+        ]
+      }
+    },
+    {
+      "domain": "shifted",
+      "position_bin": "1-64",
+      "paired_prompts": 30,
+      "common_prompt_positions": 129,
+      "exact_spec_minus_teacher": {
+        "forward_kl": -0.04878844402963493,
+        "reverse_kl": -0.07322840113594667,
+        "tv": -0.03683267957230712,
+        "greedy_agreement": 0.023255813953488372,
+        "expected_acceptance": 0.03683267961176791
+      },
+      "prompt_bootstrap_ci95": {
+        "forward_kl": [
+          -0.12634806885566252,
+          0.029723607540294943
+        ],
+        "reverse_kl": [
+          -0.1641598302293544,
+          0.028600184221198678
+        ],
+        "tv": [
+          -0.07287365134838951,
+          0.0024750385844657333
+        ],
+        "greedy_agreement": [
+          -0.03883810364392888,
+          0.08824460163812356
+        ],
+        "expected_acceptance": [
+          -0.002475037093425131,
+          0.07287365158200006
+        ]
+      }
+    },
+    {
+      "domain": "shifted",
+      "position_bin": "65-192",
+      "paired_prompts": 2,
+      "common_prompt_positions": 6,
+      "exact_spec_minus_teacher": {
+        "forward_kl": 0.17852270357453412,
+        "reverse_kl": 0.21512408165144356,
+        "tv": 0.1525899587336994,
+        "greedy_agreement": 0.0,
+        "expected_acceptance": -0.15258996685345969
+      },
+      "prompt_bootstrap_ci95": {
+        "forward_kl": [
+          0.16783612844392337,
+          0.1998958538357556
+        ],
+        "reverse_kl": [
+          0.16616223410710518,
+          0.3130477767401203
+        ],
+        "tv": [
+          0.1276543286071501,
+          0.20246121898679803
+        ],
+        "greedy_agreement": [
+          0.0,
+          0.0
+        ],
+        "expected_acceptance": [
+          -0.20246121287345886,
+          -0.12765434384346008
+        ]
+      }
+    }
+  ]
+}

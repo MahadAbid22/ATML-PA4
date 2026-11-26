@@ -1,0 +1,4575 @@
+{
+  "bootstrap": {
+    "unit": "prompt",
+    "draws": 2000,
+    "seed": 6304
+  },
+  "metrics": {
+    "throughput_ratio": "mean per-prompt ratio to its adjacent target-only run",
+    "acceptance_examined": "pooled accepted proposals divided by examined proposals",
+    "speculative_latency_ms": "mean per-prompt speculative request time"
+  },
+  "between_drafts_order": "draft minus reference on identical prompt IDs",
+  "within_draft": [
+    {
+      "draft": "original",
+      "gamma": 2,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.5498963017558026,
+        "ci95": [
+          0.513601629753311,
+          0.5858645718721048
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8054607508532423,
+        "ci95": [
+          0.7810113949963076,
+          0.8320904972244422
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 891.7635998659534,
+        "ci95": [
+          645.7510966543001,
+          1163.6250684242016
+        ]
+      }
+    },
+    {
+      "draft": "original",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "throughput_ratio": {
+        "estimate": 0.7041993851928777,
+        "ci95": [
+          0.6907904222686033,
+          0.7180058164029807
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.884071284218262,
+        "ci95": [
+          0.8722350424833076,
+          0.8961942671132161
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2462.9629113488286,
+        "ci95": [
+          2397.118348635231,
+          2527.2067665329937
+        ]
+      }
+    },
+    {
+      "draft": "original",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "throughput_ratio": {
+        "estimate": 0.7054197174269534,
+        "ci95": [
+          0.6842586500438308,
+          0.7266193379058239
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8785388127853881,
+        "ci95": [
+          0.8598001526356011,
+          0.8973305281185584
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2477.99299816567,
+        "ci95": [
+          2370.534733173099,
+          2598.563593214719
+        ]
+      }
+    },
+    {
+      "draft": "original",
+      "gamma": 2,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.5336581263976385,
+        "ci95": [
+          0.5050316821727072,
+          0.5603508976290232
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8038834951456311,
+        "ci95": [
+          0.7625380276334136,
+          0.8683022318079519
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 415.5207295019257,
+        "ci95": [
+          255.94063618288297,
+          615.8394396958704
+        ]
+      }
+    },
+    {
+      "draft": "original",
+      "gamma": 4,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.539028030788331,
+        "ci95": [
+          0.506069889183335,
+          0.5729669429677434
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.7998111425873465,
+        "ci95": [
+          0.7783349551531562,
+          0.8234891703846846
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 976.792897231644,
+        "ci95": [
+          703.3116769934228,
+          1287.7431792322022
+        ]
+      }
+    },
+    {
+      "draft": "original",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "throughput_ratio": {
+        "estimate": 0.7137368723294781,
+        "ci95": [
+          0.6980718804886251,
+          0.7299649798038438
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8779176904176904,
+        "ci95": [
+          0.8670115834627884,
+          0.8885806887287742
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2449.3007058030344,
+        "ci95": [
+          2378.18340728137,
+          2525.869863743707
+        ]
+      }
+    },
+    {
+      "draft": "original",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "throughput_ratio": {
+        "estimate": 0.7278121999495094,
+        "ci95": [
+          0.7038033023530236,
+          0.7527884274302621
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8814531548757171,
+        "ci95": [
+          0.8664370851171449,
+          0.897309665641814
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2359.3620055835345,
+        "ci95": [
+          2284.154521188672,
+          2437.4444167909132
+        ]
+      }
+    },
+    {
+      "draft": "original",
+      "gamma": 4,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.5726532452202288,
+        "ci95": [
+          0.5222014216055739,
+          0.627596160377799
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.7898172323759791,
+        "ci95": [
+          0.7524548804331478,
+          0.8421976563628485
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 546.2103767184695,
+        "ci95": [
+          310.755997007509,
+          808.6486710540581
+        ]
+      }
+    },
+    {
+      "draft": "off_6304",
+      "gamma": 2,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.5819450984362706,
+        "ci95": [
+          0.5387815304747045,
+          0.6229865127380096
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8794871794871795,
+        "ci95": [
+          0.8565938597091617,
+          0.9054448388430341
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 606.0712212619061,
+        "ci95": [
+          434.18570030313276,
+          806.6905727968453
+        ]
+      }
+    },
+    {
+      "draft": "off_6304",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "throughput_ratio": {
+        "estimate": 0.6940501591651842,
+        "ci95": [
+          0.6860108131751163,
+          0.7021070796595333
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8747478452228131,
+        "ci95": [
+          0.8629806507142649,
+          0.8866421033213915
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2040.6674842248322,
+        "ci95": [
+          2009.5880999458193,
+          2070.762175432125
+        ]
+      }
+    },
+    {
+      "draft": "off_6304",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "throughput_ratio": {
+        "estimate": 0.6898200288528483,
+        "ci95": [
+          0.6776417915319561,
+          0.7026664018497959
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8628519527702089,
+        "ci95": [
+          0.8460476612159735,
+          0.8812471343420449
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2073.515667256288,
+        "ci95": [
+          2032.6656837736361,
+          2112.9200663254474
+        ]
+      }
+    },
+    {
+      "draft": "off_6304",
+      "gamma": 2,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.5191687989183474,
+        "ci95": [
+          0.49272426526102725,
+          0.5449284753881705
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.7920997920997921,
+        "ci95": [
+          0.7482388078470824,
+          0.8428204750325449
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 408.76791551418137,
+        "ci95": [
+          280.3757851973205,
+          548.0227140493662
+        ]
+      }
+    },
+    {
+      "draft": "off_6304",
+      "gamma": 4,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.58597772242069,
+        "ci95": [
+          0.5384133764835104,
+          0.6367299683780714
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8460837887067395,
+        "ci95": [
+          0.8213644688644688,
+          0.8788703465809531
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 744.9888643197482,
+        "ci95": [
+          521.138585968074,
+          979.1103653016762
+        ]
+      }
+    },
+    {
+      "draft": "off_6304",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "throughput_ratio": {
+        "estimate": 0.7077035003434166,
+        "ci95": [
+          0.6935858039468884,
+          0.7232477460087574
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8754013147836722,
+        "ci95": [
+          0.8655686008605588,
+          0.8857946383089844
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2025.9275116443557,
+        "ci95": [
+          1980.3460328053916,
+          2069.201968929653
+        ]
+      }
+    },
+    {
+      "draft": "off_6304",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "throughput_ratio": {
+        "estimate": 0.7174056474204816,
+        "ci95": [
+          0.6937564378194212,
+          0.7405499882589514
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8760960731986275,
+        "ci95": [
+          0.8585997972368155,
+          0.8925978841768623
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2003.047472811886,
+        "ci95": [
+          1932.0095959608202,
+          2074.81856057484
+        ]
+      }
+    },
+    {
+      "draft": "off_6304",
+      "gamma": 4,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.5474716713610438,
+        "ci95": [
+          0.5004510380619,
+          0.5969898667848312
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.7924217462932455,
+        "ci95": [
+          0.745222374139905,
+          0.8425844070347032
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 455.74218103623326,
+        "ci95": [
+          296.1148625318068,
+          631.1636799308811
+        ]
+      }
+    },
+    {
+      "draft": "off_6305",
+      "gamma": 2,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.5737185466265493,
+        "ci95": [
+          0.5297543505611176,
+          0.6174668901529602
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8731707317073171,
+        "ci95": [
+          0.8509755158607946,
+          0.8992050052779732
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 657.7491469031278,
+        "ci95": [
+          478.97883082080324,
+          850.9674942128183
+        ]
+      }
+    },
+    {
+      "draft": "off_6305",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "throughput_ratio": {
+        "estimate": 0.6888634308318696,
+        "ci95": [
+          0.6811068744706356,
+          0.6969141807372065
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8776371308016878,
+        "ci95": [
+          0.8676625393684629,
+          0.8877404536044341
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2089.4475644852114,
+        "ci95": [
+          2056.8512959173677,
+          2119.886156132901
+        ]
+      }
+    },
+    {
+      "draft": "off_6305",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "throughput_ratio": {
+        "estimate": 0.6842864286781262,
+        "ci95": [
+          0.67252726050984,
+          0.6960358593427152
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8711293260473588,
+        "ci95": [
+          0.8547584941127487,
+          0.8875127690185681
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2113.430861770515,
+        "ci95": [
+          2061.7692532384353,
+          2165.5569424990367
+        ]
+      }
+    },
+    {
+      "draft": "off_6305",
+      "gamma": 2,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.5202382110218694,
+        "ci95": [
+          0.49211404463666986,
+          0.5482806796830823
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8053949903660886,
+        "ci95": [
+          0.7673866836824503,
+          0.8495356675055558
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 435.9403202814671,
+        "ci95": [
+          282.8960722404493,
+          605.6767001721404
+        ]
+      }
+    },
+    {
+      "draft": "off_6305",
+      "gamma": 4,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.5836527244371861,
+        "ci95": [
+          0.5373673859947199,
+          0.6305091910100131
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8606237816764133,
+        "ci95": [
+          0.8392992406161858,
+          0.8884087669280114
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 700.2964799292386,
+        "ci95": [
+          487.7638054846223,
+          936.3864920134558
+        ]
+      }
+    },
+    {
+      "draft": "off_6305",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "throughput_ratio": {
+        "estimate": 0.694419296515503,
+        "ci95": [
+          0.6780380503782283,
+          0.711666090475163
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8709135349831958,
+        "ci95": [
+          0.8592035965322883,
+          0.8833289203818622
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2104.851368611465,
+        "ci95": [
+          2047.9829634962155,
+          2160.4438261107616
+        ]
+      }
+    },
+    {
+      "draft": "off_6305",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "throughput_ratio": {
+        "estimate": 0.6973729045045486,
+        "ci95": [
+          0.6774536350060423,
+          0.7179533301963636
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8767645936665395,
+        "ci95": [
+          0.8606600195372439,
+          0.8929952827682455
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2109.945403460491,
+        "ci95": [
+          2038.5593846730746,
+          2179.2676398474514
+        ]
+      }
+    },
+    {
+      "draft": "off_6305",
+      "gamma": 4,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.5482141367419927,
+        "ci95": [
+          0.5033830948591704,
+          0.599703179368709
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.798941798941799,
+        "ci95": [
+          0.7544458842642736,
+          0.8505134326457856
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 417.5897263504642,
+        "ci95": [
+          269.9921420512692,
+          578.5986441083271
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "gamma": 2,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.5705009313527875,
+        "ci95": [
+          0.5278340978822058,
+          0.6125594028991396
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8586956521739131,
+        "ci95": [
+          0.8307318211444191,
+          0.8907229114489293
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 630.5051361521085,
+        "ci95": [
+          444.97416133390897,
+          838.0035564537441
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "throughput_ratio": {
+        "estimate": 0.6684290936026308,
+        "ci95": [
+          0.659343613432841,
+          0.677214793389236
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8438735177865613,
+        "ci95": [
+          0.8305077184577602,
+          0.8569628849099875
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2125.231570110676,
+        "ci95": [
+          2093.582611055693,
+          2157.732566469931
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "throughput_ratio": {
+        "estimate": 0.6637081065039747,
+        "ci95": [
+          0.651355910386389,
+          0.6760391109385818
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8387096774193549,
+        "ci95": [
+          0.8186131850558248,
+          0.8584350972410674
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2129.680087996045,
+        "ci95": [
+          2089.0532405983017,
+          2174.437222714581
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "gamma": 2,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.5017444025070182,
+        "ci95": [
+          0.4752167880101155,
+          0.5270115002589298
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.7897838899803536,
+        "ci95": [
+          0.7453416149068323,
+          0.8350759418662674
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 428.1342099022974,
+        "ci95": [
+          272.7512312789622,
+          612.3588147738337
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "gamma": 4,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.6000175696565593,
+        "ci95": [
+          0.5507864372350094,
+          0.6521106051041634
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.878125,
+        "ci95": [
+          0.8609777876278163,
+          0.9017346110942095
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 617.9915294536235,
+        "ci95": [
+          431.81017682637804,
+          821.1463805791814
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "throughput_ratio": {
+        "estimate": 0.6666807864800643,
+        "ci95": [
+          0.6527080709195652,
+          0.6820396926984753
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8502503413746018,
+        "ci95": [
+          0.8387875131955964,
+          0.8628391333107173
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2145.371833066747,
+        "ci95": [
+          2091.9411926991233,
+          2196.680960724176
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "throughput_ratio": {
+        "estimate": 0.6697898052206067,
+        "ci95": [
+          0.6484435712138958,
+          0.6915517944585017
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8538432411965164,
+        "ci95": [
+          0.8361580328537124,
+          0.8708571428571429
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2142.6183809380746,
+        "ci95": [
+          2072.9595189369925,
+          2218.1968375373494
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "gamma": 4,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.5087414036606959,
+        "ci95": [
+          0.4699807605580028,
+          0.5528224690083777
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.7731397459165155,
+        "ci95": [
+          0.7339443756724551,
+          0.8203125
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 428.6544294154737,
+        "ci95": [
+          270.4652311875786,
+          610.0984913949408
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "gamma": 2,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.5842813113940424,
+        "ci95": [
+          0.539844416090781,
+          0.6267803694022585
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8574793875147232,
+        "ci95": [
+          0.8218854201068906,
+          0.8993919008483563
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 651.1229661167212,
+        "ci95": [
+          443.02443565480644,
+          879.5613193114694
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "throughput_ratio": {
+        "estimate": 0.6860923757251064,
+        "ci95": [
+          0.6786567473746502,
+          0.6934477786428218
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8577656675749319,
+        "ci95": [
+          0.8468569624819625,
+          0.8686391356527542
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2057.361188652188,
+        "ci95": [
+          2030.8258785721046,
+          2082.507870474983
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "throughput_ratio": {
+        "estimate": 0.686501476769985,
+        "ci95": [
+          0.675345246342581,
+          0.6983189347208577
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8580470162748643,
+        "ci95": [
+          0.8420727751580701,
+          0.8728364529063526
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2071.2973462274626,
+        "ci95": [
+          2036.1840116765961,
+          2105.7599741725426
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "gamma": 2,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.5252292620680773,
+        "ci95": [
+          0.4938941611352795,
+          0.5558761732607683
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.820675105485232,
+        "ci95": [
+          0.7844561327988377,
+          0.8709705518714174
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 400.97412445466034,
+        "ci95": [
+          267.1371089372891,
+          553.1084345351458
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "gamma": 4,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.5939417288558798,
+        "ci95": [
+          0.5439403645765142,
+          0.6450219192122103
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8684470820969338,
+        "ci95": [
+          0.8410233297985154,
+          0.9023533924029863
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 665.2890638671428,
+        "ci95": [
+          446.5944080994328,
+          903.9770125401263
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "throughput_ratio": {
+        "estimate": 0.6913514412533802,
+        "ci95": [
+          0.6788626403393191,
+          0.7042038529839658
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8623475609756097,
+        "ci95": [
+          0.853635014064935,
+          0.870889162873584
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2066.0738452939163,
+        "ci95": [
+          2028.5991075287166,
+          2101.3903260910106
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "throughput_ratio": {
+        "estimate": 0.6982761988741037,
+        "ci95": [
+          0.6853262956270438,
+          0.7118783040544069
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8668695321414986,
+        "ci95": [
+          0.8572510412722454,
+          0.876958349254872
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 2061.186550631343,
+        "ci95": [
+          2015.1698378188485,
+          2105.9971885991217
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "gamma": 4,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "throughput_ratio": {
+        "estimate": 0.5545689234574311,
+        "ci95": [
+          0.506090433628746,
+          0.6082477718369438
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.802491103202847,
+        "ci95": [
+          0.7630328668048973,
+          0.8498029850215248
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 422.81859840052977,
+        "ci95": [
+          269.7055852109285,
+          595.9563615951869
+        ]
+      }
+    },
+    {
+      "draft": "off_6304_unmerged",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 24,
+      "throughput_ratio": {
+        "estimate": 0.5060275911813406,
+        "ci95": [
+          0.4931509965505901,
+          0.5197975784198025
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8755739210284664,
+        "ci95": [
+          0.8564886927996966,
+          0.8936277623988792
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 3237.3655734724402,
+        "ci95": [
+          3123.1888915085015,
+          3368.8453549672586
+        ]
+      }
+    },
+    {
+      "draft": "off_6304_unmerged",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "throughput_ratio": {
+        "estimate": 0.5150745242761149,
+        "ci95": [
+          0.5024169585987412,
+          0.527389550355806
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8730086481565772,
+        "ci95": [
+          0.8528867665647432,
+          0.8917085010580915
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 3267.5474217503506,
+        "ci95": [
+          3155.6194492381715,
+          3390.465267259757
+        ]
+      }
+    },
+    {
+      "draft": "off_6304_unmerged",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 24,
+      "throughput_ratio": {
+        "estimate": 0.5001219602978768,
+        "ci95": [
+          0.481951431759207,
+          0.5185464354227176
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8809341500765697,
+        "ci95": [
+          0.8629941985373423,
+          0.8971118075324797
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 3351.8716611712684,
+        "ci95": [
+          3204.9189198029126,
+          3490.0158484988424
+        ]
+      }
+    },
+    {
+      "draft": "off_6304_unmerged",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "throughput_ratio": {
+        "estimate": 0.5035817531801322,
+        "ci95": [
+          0.48729438321342533,
+          0.5202890277168848
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.8809341500765697,
+        "ci95": [
+          0.8629941985373423,
+          0.8971118075324797
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 3317.95692475013,
+        "ci95": [
+          3191.1084801402467,
+          3437.3965949399767
+        ]
+      }
+    }
+  ],
+  "between_drafts": [
+    {
+      "draft": "off_6304",
+      "reference": "original",
+      "gamma": 2,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-familiar-0000",
+        "SHORT-familiar-0001",
+        "SHORT-familiar-0002",
+        "SHORT-familiar-0003",
+        "SHORT-familiar-0004",
+        "SHORT-familiar-0005",
+        "SHORT-familiar-0006",
+        "SHORT-familiar-0007",
+        "SHORT-familiar-0008",
+        "SHORT-familiar-0009",
+        "SHORT-familiar-0010",
+        "SHORT-familiar-0011",
+        "SHORT-familiar-0012",
+        "SHORT-familiar-0013",
+        "SHORT-familiar-0014",
+        "SHORT-familiar-0015",
+        "SHORT-familiar-0016",
+        "SHORT-familiar-0017",
+        "SHORT-familiar-0018",
+        "SHORT-familiar-0019",
+        "SHORT-familiar-0020",
+        "SHORT-familiar-0021",
+        "SHORT-familiar-0022",
+        "SHORT-familiar-0023",
+        "SHORT-familiar-0024",
+        "SHORT-familiar-0025",
+        "SHORT-familiar-0026",
+        "SHORT-familiar-0027",
+        "SHORT-familiar-0028",
+        "SHORT-familiar-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": 0.032048796680468006,
+        "ci95": [
+          0.010974444982422879,
+          0.05380753651939799
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.07402642863393716,
+        "ci95": [
+          0.03895381032109146,
+          0.11291126161469775
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -285.69237860404735,
+        "ci95": [
+          -520.773559090109,
+          -71.97345007014528
+        ]
+      }
+    },
+    {
+      "draft": "off_6304",
+      "reference": "original",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0002",
+        "GSM8K-0003",
+        "GSM8K-0004",
+        "GSM8K-0005",
+        "GSM8K-0006",
+        "GSM8K-0007",
+        "GSM8K-0008",
+        "GSM8K-0009",
+        "GSM8K-0010",
+        "GSM8K-0011",
+        "GSM8K-0012",
+        "GSM8K-0013",
+        "GSM8K-0014",
+        "GSM8K-0015",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0018",
+        "GSM8K-0019",
+        "GSM8K-0020",
+        "GSM8K-0021",
+        "GSM8K-0022",
+        "GSM8K-0023",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0027",
+        "GSM8K-0028",
+        "GSM8K-0029",
+        "GSM8K-0030",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0033",
+        "GSM8K-0034",
+        "GSM8K-0035",
+        "GSM8K-0036",
+        "GSM8K-0037",
+        "GSM8K-0038",
+        "GSM8K-0039",
+        "GSM8K-0040",
+        "GSM8K-0041",
+        "GSM8K-0042",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0045",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0048",
+        "GSM8K-0049",
+        "GSM8K-0050",
+        "GSM8K-0051",
+        "GSM8K-0052",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0055",
+        "GSM8K-0056",
+        "GSM8K-0057",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.010149226027693525,
+        "ci95": [
+          -0.024620477656317252,
+          0.003350216036582859
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.009323438995448852,
+        "ci95": [
+          -0.021994607933275553,
+          0.0029972415737560933
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -422.29542712399643,
+        "ci95": [
+          -486.41334386628506,
+          -355.9987550176202
+        ]
+      }
+    },
+    {
+      "draft": "off_6304",
+      "reference": "original",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0003",
+        "GSM8K-0007",
+        "GSM8K-0009",
+        "GSM8K-0011",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0039",
+        "GSM8K-0041",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0056",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.015599688574105097,
+        "ci95": [
+          -0.03965829834097013,
+          0.009524872148961945
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.01568686001517927,
+        "ci95": [
+          -0.041879873027261684,
+          0.010449983528039646
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -404.4773309093821,
+        "ci95": [
+          -542.4062745246375,
+          -288.9742043128236
+        ]
+      }
+    },
+    {
+      "draft": "off_6304",
+      "reference": "original",
+      "gamma": 2,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-shifted-0000",
+        "SHORT-shifted-0001",
+        "SHORT-shifted-0002",
+        "SHORT-shifted-0003",
+        "SHORT-shifted-0004",
+        "SHORT-shifted-0005",
+        "SHORT-shifted-0006",
+        "SHORT-shifted-0007",
+        "SHORT-shifted-0008",
+        "SHORT-shifted-0009",
+        "SHORT-shifted-0010",
+        "SHORT-shifted-0011",
+        "SHORT-shifted-0012",
+        "SHORT-shifted-0013",
+        "SHORT-shifted-0014",
+        "SHORT-shifted-0015",
+        "SHORT-shifted-0016",
+        "SHORT-shifted-0017",
+        "SHORT-shifted-0018",
+        "SHORT-shifted-0019",
+        "SHORT-shifted-0020",
+        "SHORT-shifted-0021",
+        "SHORT-shifted-0022",
+        "SHORT-shifted-0023",
+        "SHORT-shifted-0024",
+        "SHORT-shifted-0025",
+        "SHORT-shifted-0026",
+        "SHORT-shifted-0027",
+        "SHORT-shifted-0028",
+        "SHORT-shifted-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.014489327479291103,
+        "ci95": [
+          -0.029425966512720145,
+          -0.0011104243931270921
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.011783703045838978,
+        "ci95": [
+          -0.07428671689583276,
+          0.04068222206926235
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -6.752813987744332,
+        "ci95": [
+          -114.56153679384447,
+          76.71421790328168
+        ]
+      }
+    },
+    {
+      "draft": "off_6304",
+      "reference": "original",
+      "gamma": 4,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-familiar-0000",
+        "SHORT-familiar-0001",
+        "SHORT-familiar-0002",
+        "SHORT-familiar-0003",
+        "SHORT-familiar-0004",
+        "SHORT-familiar-0005",
+        "SHORT-familiar-0006",
+        "SHORT-familiar-0007",
+        "SHORT-familiar-0008",
+        "SHORT-familiar-0009",
+        "SHORT-familiar-0010",
+        "SHORT-familiar-0011",
+        "SHORT-familiar-0012",
+        "SHORT-familiar-0013",
+        "SHORT-familiar-0014",
+        "SHORT-familiar-0015",
+        "SHORT-familiar-0016",
+        "SHORT-familiar-0017",
+        "SHORT-familiar-0018",
+        "SHORT-familiar-0019",
+        "SHORT-familiar-0020",
+        "SHORT-familiar-0021",
+        "SHORT-familiar-0022",
+        "SHORT-familiar-0023",
+        "SHORT-familiar-0024",
+        "SHORT-familiar-0025",
+        "SHORT-familiar-0026",
+        "SHORT-familiar-0027",
+        "SHORT-familiar-0028",
+        "SHORT-familiar-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": 0.04694969163235907,
+        "ci95": [
+          0.013101367763445271,
+          0.0845539568921472
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.04627264611939297,
+        "ci95": [
+          0.017714902001932924,
+          0.07590839000846371
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -231.80403291189577,
+        "ci95": [
+          -495.600160873073,
+          8.332923620497748
+        ]
+      }
+    },
+    {
+      "draft": "off_6304",
+      "reference": "original",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0002",
+        "GSM8K-0003",
+        "GSM8K-0004",
+        "GSM8K-0005",
+        "GSM8K-0006",
+        "GSM8K-0007",
+        "GSM8K-0008",
+        "GSM8K-0009",
+        "GSM8K-0010",
+        "GSM8K-0011",
+        "GSM8K-0012",
+        "GSM8K-0013",
+        "GSM8K-0014",
+        "GSM8K-0015",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0018",
+        "GSM8K-0019",
+        "GSM8K-0020",
+        "GSM8K-0021",
+        "GSM8K-0022",
+        "GSM8K-0023",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0027",
+        "GSM8K-0028",
+        "GSM8K-0029",
+        "GSM8K-0030",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0033",
+        "GSM8K-0034",
+        "GSM8K-0035",
+        "GSM8K-0036",
+        "GSM8K-0037",
+        "GSM8K-0038",
+        "GSM8K-0039",
+        "GSM8K-0040",
+        "GSM8K-0041",
+        "GSM8K-0042",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0045",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0048",
+        "GSM8K-0049",
+        "GSM8K-0050",
+        "GSM8K-0051",
+        "GSM8K-0052",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0055",
+        "GSM8K-0056",
+        "GSM8K-0057",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.006033371986061575,
+        "ci95": [
+          -0.027426568519331153,
+          0.016307175310318885
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.0025163756340181864,
+        "ci95": [
+          -0.016711613674263916,
+          0.012511822896595337
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -423.37319415867864,
+        "ci95": [
+          -506.90268786510075,
+          -347.16570800388604
+        ]
+      }
+    },
+    {
+      "draft": "off_6304",
+      "reference": "original",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0003",
+        "GSM8K-0007",
+        "GSM8K-0009",
+        "GSM8K-0011",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0039",
+        "GSM8K-0041",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0056",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.01040655252902778,
+        "ci95": [
+          -0.04225705665174011,
+          0.024336208320249034
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.005357081677089592,
+        "ci95": [
+          -0.028826612105354775,
+          0.01854258183563296
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -356.3145327716484,
+        "ci95": [
+          -466.7816970205725,
+          -256.53352945231154
+        ]
+      }
+    },
+    {
+      "draft": "off_6304",
+      "reference": "original",
+      "gamma": 4,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-shifted-0000",
+        "SHORT-shifted-0001",
+        "SHORT-shifted-0002",
+        "SHORT-shifted-0003",
+        "SHORT-shifted-0004",
+        "SHORT-shifted-0005",
+        "SHORT-shifted-0006",
+        "SHORT-shifted-0007",
+        "SHORT-shifted-0008",
+        "SHORT-shifted-0009",
+        "SHORT-shifted-0010",
+        "SHORT-shifted-0011",
+        "SHORT-shifted-0012",
+        "SHORT-shifted-0013",
+        "SHORT-shifted-0014",
+        "SHORT-shifted-0015",
+        "SHORT-shifted-0016",
+        "SHORT-shifted-0017",
+        "SHORT-shifted-0018",
+        "SHORT-shifted-0019",
+        "SHORT-shifted-0020",
+        "SHORT-shifted-0021",
+        "SHORT-shifted-0022",
+        "SHORT-shifted-0023",
+        "SHORT-shifted-0024",
+        "SHORT-shifted-0025",
+        "SHORT-shifted-0026",
+        "SHORT-shifted-0027",
+        "SHORT-shifted-0028",
+        "SHORT-shifted-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.025181573859184958,
+        "ci95": [
+          -0.054749275374304636,
+          0.001739628774284802
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.002604513917266349,
+        "ci95": [
+          -0.04526194390214584,
+          0.05515073520303851
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -90.46819568223628,
+        "ci95": [
+          -228.42248285538514,
+          25.80763849148446
+        ]
+      }
+    },
+    {
+      "draft": "off_6305",
+      "reference": "original",
+      "gamma": 2,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-familiar-0000",
+        "SHORT-familiar-0001",
+        "SHORT-familiar-0002",
+        "SHORT-familiar-0003",
+        "SHORT-familiar-0004",
+        "SHORT-familiar-0005",
+        "SHORT-familiar-0006",
+        "SHORT-familiar-0007",
+        "SHORT-familiar-0008",
+        "SHORT-familiar-0009",
+        "SHORT-familiar-0010",
+        "SHORT-familiar-0011",
+        "SHORT-familiar-0012",
+        "SHORT-familiar-0013",
+        "SHORT-familiar-0014",
+        "SHORT-familiar-0015",
+        "SHORT-familiar-0016",
+        "SHORT-familiar-0017",
+        "SHORT-familiar-0018",
+        "SHORT-familiar-0019",
+        "SHORT-familiar-0020",
+        "SHORT-familiar-0021",
+        "SHORT-familiar-0022",
+        "SHORT-familiar-0023",
+        "SHORT-familiar-0024",
+        "SHORT-familiar-0025",
+        "SHORT-familiar-0026",
+        "SHORT-familiar-0027",
+        "SHORT-familiar-0028",
+        "SHORT-familiar-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": 0.02382224487074669,
+        "ci95": [
+          -0.0028046242837583583,
+          0.04975511260137731
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.06770998085407476,
+        "ci95": [
+          0.030579693486440032,
+          0.10569474016638436
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -234.01445296282566,
+        "ci95": [
+          -445.3862030307452,
+          -33.38755467683477
+        ]
+      }
+    },
+    {
+      "draft": "off_6305",
+      "reference": "original",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0002",
+        "GSM8K-0003",
+        "GSM8K-0004",
+        "GSM8K-0005",
+        "GSM8K-0006",
+        "GSM8K-0007",
+        "GSM8K-0008",
+        "GSM8K-0009",
+        "GSM8K-0010",
+        "GSM8K-0011",
+        "GSM8K-0012",
+        "GSM8K-0013",
+        "GSM8K-0014",
+        "GSM8K-0015",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0018",
+        "GSM8K-0019",
+        "GSM8K-0020",
+        "GSM8K-0021",
+        "GSM8K-0022",
+        "GSM8K-0023",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0027",
+        "GSM8K-0028",
+        "GSM8K-0029",
+        "GSM8K-0030",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0033",
+        "GSM8K-0034",
+        "GSM8K-0035",
+        "GSM8K-0036",
+        "GSM8K-0037",
+        "GSM8K-0038",
+        "GSM8K-0039",
+        "GSM8K-0040",
+        "GSM8K-0041",
+        "GSM8K-0042",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0045",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0048",
+        "GSM8K-0049",
+        "GSM8K-0050",
+        "GSM8K-0051",
+        "GSM8K-0052",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0055",
+        "GSM8K-0056",
+        "GSM8K-0057",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.015335954361008097,
+        "ci95": [
+          -0.02894567898408994,
+          -0.0018984397835945417
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.006434153416574162,
+        "ci95": [
+          -0.01779826770107986,
+          0.005445340602454145
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -373.5153468636172,
+        "ci95": [
+          -434.1083127904978,
+          -312.7326214822218
+        ]
+      }
+    },
+    {
+      "draft": "off_6305",
+      "reference": "original",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0003",
+        "GSM8K-0007",
+        "GSM8K-0009",
+        "GSM8K-0011",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0039",
+        "GSM8K-0041",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0056",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.02113328874882725,
+        "ci95": [
+          -0.04256213949893688,
+          -0.00017485748555904306
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.007409486738029325,
+        "ci95": [
+          -0.027520446380062506,
+          0.014099832187886347
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -364.562136395155,
+        "ci95": [
+          -479.7679066607996,
+          -257.58796657892174
+        ]
+      }
+    },
+    {
+      "draft": "off_6305",
+      "reference": "original",
+      "gamma": 2,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-shifted-0000",
+        "SHORT-shifted-0001",
+        "SHORT-shifted-0002",
+        "SHORT-shifted-0003",
+        "SHORT-shifted-0004",
+        "SHORT-shifted-0005",
+        "SHORT-shifted-0006",
+        "SHORT-shifted-0007",
+        "SHORT-shifted-0008",
+        "SHORT-shifted-0009",
+        "SHORT-shifted-0010",
+        "SHORT-shifted-0011",
+        "SHORT-shifted-0012",
+        "SHORT-shifted-0013",
+        "SHORT-shifted-0014",
+        "SHORT-shifted-0015",
+        "SHORT-shifted-0016",
+        "SHORT-shifted-0017",
+        "SHORT-shifted-0018",
+        "SHORT-shifted-0019",
+        "SHORT-shifted-0020",
+        "SHORT-shifted-0021",
+        "SHORT-shifted-0022",
+        "SHORT-shifted-0023",
+        "SHORT-shifted-0024",
+        "SHORT-shifted-0025",
+        "SHORT-shifted-0026",
+        "SHORT-shifted-0027",
+        "SHORT-shifted-0028",
+        "SHORT-shifted-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.013419915375769143,
+        "ci95": [
+          -0.03165827420935879,
+          0.004058485082752459
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.0015114952204575705,
+        "ci95": [
+          -0.06178614095194546,
+          0.06276636606942011
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 20.41959077954141,
+        "ci95": [
+          -50.93696483607338,
+          85.00917746110638
+        ]
+      }
+    },
+    {
+      "draft": "off_6305",
+      "reference": "original",
+      "gamma": 4,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-familiar-0000",
+        "SHORT-familiar-0001",
+        "SHORT-familiar-0002",
+        "SHORT-familiar-0003",
+        "SHORT-familiar-0004",
+        "SHORT-familiar-0005",
+        "SHORT-familiar-0006",
+        "SHORT-familiar-0007",
+        "SHORT-familiar-0008",
+        "SHORT-familiar-0009",
+        "SHORT-familiar-0010",
+        "SHORT-familiar-0011",
+        "SHORT-familiar-0012",
+        "SHORT-familiar-0013",
+        "SHORT-familiar-0014",
+        "SHORT-familiar-0015",
+        "SHORT-familiar-0016",
+        "SHORT-familiar-0017",
+        "SHORT-familiar-0018",
+        "SHORT-familiar-0019",
+        "SHORT-familiar-0020",
+        "SHORT-familiar-0021",
+        "SHORT-familiar-0022",
+        "SHORT-familiar-0023",
+        "SHORT-familiar-0024",
+        "SHORT-familiar-0025",
+        "SHORT-familiar-0026",
+        "SHORT-familiar-0027",
+        "SHORT-familiar-0028",
+        "SHORT-familiar-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": 0.04462469364885513,
+        "ci95": [
+          0.012037322598614841,
+          0.07933517956469674
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.060812639089066756,
+        "ci95": [
+          0.03663792240795906,
+          0.08882856143551947
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -276.49641730240546,
+        "ci95": [
+          -529.5824094839676,
+          -47.06310494703466
+        ]
+      }
+    },
+    {
+      "draft": "off_6305",
+      "reference": "original",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0002",
+        "GSM8K-0003",
+        "GSM8K-0004",
+        "GSM8K-0005",
+        "GSM8K-0006",
+        "GSM8K-0007",
+        "GSM8K-0008",
+        "GSM8K-0009",
+        "GSM8K-0010",
+        "GSM8K-0011",
+        "GSM8K-0012",
+        "GSM8K-0013",
+        "GSM8K-0014",
+        "GSM8K-0015",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0018",
+        "GSM8K-0019",
+        "GSM8K-0020",
+        "GSM8K-0021",
+        "GSM8K-0022",
+        "GSM8K-0023",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0027",
+        "GSM8K-0028",
+        "GSM8K-0029",
+        "GSM8K-0030",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0033",
+        "GSM8K-0034",
+        "GSM8K-0035",
+        "GSM8K-0036",
+        "GSM8K-0037",
+        "GSM8K-0038",
+        "GSM8K-0039",
+        "GSM8K-0040",
+        "GSM8K-0041",
+        "GSM8K-0042",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0045",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0048",
+        "GSM8K-0049",
+        "GSM8K-0050",
+        "GSM8K-0051",
+        "GSM8K-0052",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0055",
+        "GSM8K-0056",
+        "GSM8K-0057",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.019317575813975085,
+        "ci95": [
+          -0.040135617532867936,
+          0.0030348103096652403
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.007004155434494619,
+        "ci95": [
+          -0.020626048931891544,
+          0.008215212773928155
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -344.44933719156916,
+        "ci95": [
+          -434.6272328291525,
+          -256.74423724092793
+        ]
+      }
+    },
+    {
+      "draft": "off_6305",
+      "reference": "original",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0003",
+        "GSM8K-0007",
+        "GSM8K-0009",
+        "GSM8K-0011",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0039",
+        "GSM8K-0041",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0056",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.030439295444960823,
+        "ci95": [
+          -0.06207468659011316,
+          0.0030449078576937827
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.0046885612091776,
+        "ci95": [
+          -0.026366602533000424,
+          0.01819093383306964
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -249.4166021230435,
+        "ci95": [
+          -350.69833994966757,
+          -150.6817797128859
+        ]
+      }
+    },
+    {
+      "draft": "off_6305",
+      "reference": "original",
+      "gamma": 4,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-shifted-0000",
+        "SHORT-shifted-0001",
+        "SHORT-shifted-0002",
+        "SHORT-shifted-0003",
+        "SHORT-shifted-0004",
+        "SHORT-shifted-0005",
+        "SHORT-shifted-0006",
+        "SHORT-shifted-0007",
+        "SHORT-shifted-0008",
+        "SHORT-shifted-0009",
+        "SHORT-shifted-0010",
+        "SHORT-shifted-0011",
+        "SHORT-shifted-0012",
+        "SHORT-shifted-0013",
+        "SHORT-shifted-0014",
+        "SHORT-shifted-0015",
+        "SHORT-shifted-0016",
+        "SHORT-shifted-0017",
+        "SHORT-shifted-0018",
+        "SHORT-shifted-0019",
+        "SHORT-shifted-0020",
+        "SHORT-shifted-0021",
+        "SHORT-shifted-0022",
+        "SHORT-shifted-0023",
+        "SHORT-shifted-0024",
+        "SHORT-shifted-0025",
+        "SHORT-shifted-0026",
+        "SHORT-shifted-0027",
+        "SHORT-shifted-0028",
+        "SHORT-shifted-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.02443910847823605,
+        "ci95": [
+          -0.05723886705782384,
+          0.006075642173854888
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.009124566565819836,
+        "ci95": [
+          -0.04590266309958391,
+          0.060106801042008884
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -128.62065036800533,
+        "ci95": [
+          -280.6251984897729,
+          -2.443268327260764
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "reference": "original",
+      "gamma": 2,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-familiar-0000",
+        "SHORT-familiar-0001",
+        "SHORT-familiar-0002",
+        "SHORT-familiar-0003",
+        "SHORT-familiar-0004",
+        "SHORT-familiar-0005",
+        "SHORT-familiar-0006",
+        "SHORT-familiar-0007",
+        "SHORT-familiar-0008",
+        "SHORT-familiar-0009",
+        "SHORT-familiar-0010",
+        "SHORT-familiar-0011",
+        "SHORT-familiar-0012",
+        "SHORT-familiar-0013",
+        "SHORT-familiar-0014",
+        "SHORT-familiar-0015",
+        "SHORT-familiar-0016",
+        "SHORT-familiar-0017",
+        "SHORT-familiar-0018",
+        "SHORT-familiar-0019",
+        "SHORT-familiar-0020",
+        "SHORT-familiar-0021",
+        "SHORT-familiar-0022",
+        "SHORT-familiar-0023",
+        "SHORT-familiar-0024",
+        "SHORT-familiar-0025",
+        "SHORT-familiar-0026",
+        "SHORT-familiar-0027",
+        "SHORT-familiar-0028",
+        "SHORT-familiar-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": 0.020604629596984836,
+        "ci95": [
+          -0.0017456615060981726,
+          0.040846730883772844
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.05323490132067077,
+        "ci95": [
+          0.017747568999691665,
+          0.08969531969484326
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -261.2584637138449,
+        "ci95": [
+          -509.3851929672868,
+          -42.695648820857556
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "reference": "original",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0002",
+        "GSM8K-0003",
+        "GSM8K-0004",
+        "GSM8K-0005",
+        "GSM8K-0006",
+        "GSM8K-0007",
+        "GSM8K-0008",
+        "GSM8K-0009",
+        "GSM8K-0010",
+        "GSM8K-0011",
+        "GSM8K-0012",
+        "GSM8K-0013",
+        "GSM8K-0014",
+        "GSM8K-0015",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0018",
+        "GSM8K-0019",
+        "GSM8K-0020",
+        "GSM8K-0021",
+        "GSM8K-0022",
+        "GSM8K-0023",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0027",
+        "GSM8K-0028",
+        "GSM8K-0029",
+        "GSM8K-0030",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0033",
+        "GSM8K-0034",
+        "GSM8K-0035",
+        "GSM8K-0036",
+        "GSM8K-0037",
+        "GSM8K-0038",
+        "GSM8K-0039",
+        "GSM8K-0040",
+        "GSM8K-0041",
+        "GSM8K-0042",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0045",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0048",
+        "GSM8K-0049",
+        "GSM8K-0050",
+        "GSM8K-0051",
+        "GSM8K-0052",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0055",
+        "GSM8K-0056",
+        "GSM8K-0057",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.035770291590246917,
+        "ci95": [
+          -0.0485221580583096,
+          -0.023374339795227222
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.0401977664317007,
+        "ci95": [
+          -0.05140775450234588,
+          -0.028362419644909553
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -337.7313412381527,
+        "ci95": [
+          -400.07271852512804,
+          -274.3673721959931
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "reference": "original",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0003",
+        "GSM8K-0007",
+        "GSM8K-0009",
+        "GSM8K-0011",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0039",
+        "GSM8K-0041",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0056",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.041711610922978704,
+        "ci95": [
+          -0.06305784158651484,
+          -0.022110504069011147
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.039829135366033275,
+        "ci95": [
+          -0.0612171395681521,
+          -0.018678413326799724
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -348.31291016962496,
+        "ci95": [
+          -461.1031587652783,
+          -245.23025356141565
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "reference": "original",
+      "gamma": 2,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-shifted-0000",
+        "SHORT-shifted-0001",
+        "SHORT-shifted-0002",
+        "SHORT-shifted-0003",
+        "SHORT-shifted-0004",
+        "SHORT-shifted-0005",
+        "SHORT-shifted-0006",
+        "SHORT-shifted-0007",
+        "SHORT-shifted-0008",
+        "SHORT-shifted-0009",
+        "SHORT-shifted-0010",
+        "SHORT-shifted-0011",
+        "SHORT-shifted-0012",
+        "SHORT-shifted-0013",
+        "SHORT-shifted-0014",
+        "SHORT-shifted-0015",
+        "SHORT-shifted-0016",
+        "SHORT-shifted-0017",
+        "SHORT-shifted-0018",
+        "SHORT-shifted-0019",
+        "SHORT-shifted-0020",
+        "SHORT-shifted-0021",
+        "SHORT-shifted-0022",
+        "SHORT-shifted-0023",
+        "SHORT-shifted-0024",
+        "SHORT-shifted-0025",
+        "SHORT-shifted-0026",
+        "SHORT-shifted-0027",
+        "SHORT-shifted-0028",
+        "SHORT-shifted-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.031913723890620305,
+        "ci95": [
+          -0.047825855160350414,
+          -0.016237707793902618
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.014099605165277418,
+        "ci95": [
+          -0.08603220403230367,
+          0.04956548429373136
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 12.613480400371714,
+        "ci95": [
+          -18.787223143663084,
+          36.96159390574998
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "reference": "original",
+      "gamma": 4,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-familiar-0000",
+        "SHORT-familiar-0001",
+        "SHORT-familiar-0002",
+        "SHORT-familiar-0003",
+        "SHORT-familiar-0004",
+        "SHORT-familiar-0005",
+        "SHORT-familiar-0006",
+        "SHORT-familiar-0007",
+        "SHORT-familiar-0008",
+        "SHORT-familiar-0009",
+        "SHORT-familiar-0010",
+        "SHORT-familiar-0011",
+        "SHORT-familiar-0012",
+        "SHORT-familiar-0013",
+        "SHORT-familiar-0014",
+        "SHORT-familiar-0015",
+        "SHORT-familiar-0016",
+        "SHORT-familiar-0017",
+        "SHORT-familiar-0018",
+        "SHORT-familiar-0019",
+        "SHORT-familiar-0020",
+        "SHORT-familiar-0021",
+        "SHORT-familiar-0022",
+        "SHORT-familiar-0023",
+        "SHORT-familiar-0024",
+        "SHORT-familiar-0025",
+        "SHORT-familiar-0026",
+        "SHORT-familiar-0027",
+        "SHORT-familiar-0028",
+        "SHORT-familiar-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": 0.06098953886822833,
+        "ci95": [
+          0.025538078909940296,
+          0.0992102151436751
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.07831385741265351,
+        "ci95": [
+          0.05041424113483032,
+          0.10877428739802653
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -358.80136777802056,
+        "ci95": [
+          -639.7108348802915,
+          -103.39131848476742
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "reference": "original",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0002",
+        "GSM8K-0003",
+        "GSM8K-0004",
+        "GSM8K-0005",
+        "GSM8K-0006",
+        "GSM8K-0007",
+        "GSM8K-0008",
+        "GSM8K-0009",
+        "GSM8K-0010",
+        "GSM8K-0011",
+        "GSM8K-0012",
+        "GSM8K-0013",
+        "GSM8K-0014",
+        "GSM8K-0015",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0018",
+        "GSM8K-0019",
+        "GSM8K-0020",
+        "GSM8K-0021",
+        "GSM8K-0022",
+        "GSM8K-0023",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0027",
+        "GSM8K-0028",
+        "GSM8K-0029",
+        "GSM8K-0030",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0033",
+        "GSM8K-0034",
+        "GSM8K-0035",
+        "GSM8K-0036",
+        "GSM8K-0037",
+        "GSM8K-0038",
+        "GSM8K-0039",
+        "GSM8K-0040",
+        "GSM8K-0041",
+        "GSM8K-0042",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0045",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0048",
+        "GSM8K-0049",
+        "GSM8K-0050",
+        "GSM8K-0051",
+        "GSM8K-0052",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0055",
+        "GSM8K-0056",
+        "GSM8K-0057",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.04705608584941379,
+        "ci95": [
+          -0.06832249055884008,
+          -0.02575800201305341
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.02766734904308865,
+        "ci95": [
+          -0.04337466069867274,
+          -0.012110578129730225
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -303.9288727362873,
+        "ci95": [
+          -391.95723642637586,
+          -218.10806101465786
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "reference": "original",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0003",
+        "GSM8K-0007",
+        "GSM8K-0009",
+        "GSM8K-0011",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0039",
+        "GSM8K-0041",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0056",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.05802239472890269,
+        "ci95": [
+          -0.08853944747460271,
+          -0.022840461932544284
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.027609913679200626,
+        "ci95": [
+          -0.04994697725912374,
+          -0.0033391301722524376
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -216.74362464545993,
+        "ci95": [
+          -311.61698928384203,
+          -124.49592732740109
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "reference": "original",
+      "gamma": 4,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-shifted-0000",
+        "SHORT-shifted-0001",
+        "SHORT-shifted-0002",
+        "SHORT-shifted-0003",
+        "SHORT-shifted-0004",
+        "SHORT-shifted-0005",
+        "SHORT-shifted-0006",
+        "SHORT-shifted-0007",
+        "SHORT-shifted-0008",
+        "SHORT-shifted-0009",
+        "SHORT-shifted-0010",
+        "SHORT-shifted-0011",
+        "SHORT-shifted-0012",
+        "SHORT-shifted-0013",
+        "SHORT-shifted-0014",
+        "SHORT-shifted-0015",
+        "SHORT-shifted-0016",
+        "SHORT-shifted-0017",
+        "SHORT-shifted-0018",
+        "SHORT-shifted-0019",
+        "SHORT-shifted-0020",
+        "SHORT-shifted-0021",
+        "SHORT-shifted-0022",
+        "SHORT-shifted-0023",
+        "SHORT-shifted-0024",
+        "SHORT-shifted-0025",
+        "SHORT-shifted-0026",
+        "SHORT-shifted-0027",
+        "SHORT-shifted-0028",
+        "SHORT-shifted-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.06391184155953289,
+        "ci95": [
+          -0.09332555243005765,
+          -0.03479046053633772
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.016677486459463653,
+        "ci95": [
+          -0.06018492276388788,
+          0.027523622055280604
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -117.55594730299583,
+        "ci95": [
+          -258.86517540381953,
+          6.9903749423004315
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "reference": "original",
+      "gamma": 2,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-familiar-0000",
+        "SHORT-familiar-0001",
+        "SHORT-familiar-0002",
+        "SHORT-familiar-0003",
+        "SHORT-familiar-0004",
+        "SHORT-familiar-0005",
+        "SHORT-familiar-0006",
+        "SHORT-familiar-0007",
+        "SHORT-familiar-0008",
+        "SHORT-familiar-0009",
+        "SHORT-familiar-0010",
+        "SHORT-familiar-0011",
+        "SHORT-familiar-0012",
+        "SHORT-familiar-0013",
+        "SHORT-familiar-0014",
+        "SHORT-familiar-0015",
+        "SHORT-familiar-0016",
+        "SHORT-familiar-0017",
+        "SHORT-familiar-0018",
+        "SHORT-familiar-0019",
+        "SHORT-familiar-0020",
+        "SHORT-familiar-0021",
+        "SHORT-familiar-0022",
+        "SHORT-familiar-0023",
+        "SHORT-familiar-0024",
+        "SHORT-familiar-0025",
+        "SHORT-familiar-0026",
+        "SHORT-familiar-0027",
+        "SHORT-familiar-0028",
+        "SHORT-familiar-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": 0.03438500963823976,
+        "ci95": [
+          0.010061884559888752,
+          0.060483775326975346
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.05201863666148088,
+        "ci95": [
+          0.0052427110955734135,
+          0.10129740334884155
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -240.64063374923228,
+        "ci95": [
+          -491.4751598250586,
+          -5.670415672721106
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "reference": "original",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0002",
+        "GSM8K-0003",
+        "GSM8K-0004",
+        "GSM8K-0005",
+        "GSM8K-0006",
+        "GSM8K-0007",
+        "GSM8K-0008",
+        "GSM8K-0009",
+        "GSM8K-0010",
+        "GSM8K-0011",
+        "GSM8K-0012",
+        "GSM8K-0013",
+        "GSM8K-0014",
+        "GSM8K-0015",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0018",
+        "GSM8K-0019",
+        "GSM8K-0020",
+        "GSM8K-0021",
+        "GSM8K-0022",
+        "GSM8K-0023",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0027",
+        "GSM8K-0028",
+        "GSM8K-0029",
+        "GSM8K-0030",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0033",
+        "GSM8K-0034",
+        "GSM8K-0035",
+        "GSM8K-0036",
+        "GSM8K-0037",
+        "GSM8K-0038",
+        "GSM8K-0039",
+        "GSM8K-0040",
+        "GSM8K-0041",
+        "GSM8K-0042",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0045",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0048",
+        "GSM8K-0049",
+        "GSM8K-0050",
+        "GSM8K-0051",
+        "GSM8K-0052",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0055",
+        "GSM8K-0056",
+        "GSM8K-0057",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.01810700946777133,
+        "ci95": [
+          -0.0345960760493188,
+          -0.003079964391483511
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.026305616643330088,
+        "ci95": [
+          -0.03938642376413614,
+          -0.013653653262616621
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -405.60172269664054,
+        "ci95": [
+          -471.8281813706076,
+          -339.4574500049323
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "reference": "original",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0003",
+        "GSM8K-0007",
+        "GSM8K-0009",
+        "GSM8K-0011",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0039",
+        "GSM8K-0041",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0056",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.018918240656968455,
+        "ci95": [
+          -0.04286829535327967,
+          0.004917698956427397
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.020491796510523796,
+        "ci95": [
+          -0.043933873092801265,
+          0.002775236196915323
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -406.69565193820745,
+        "ci95": [
+          -534.2046836503866,
+          -288.2003156733845
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "reference": "original",
+      "gamma": 2,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-shifted-0000",
+        "SHORT-shifted-0001",
+        "SHORT-shifted-0002",
+        "SHORT-shifted-0003",
+        "SHORT-shifted-0004",
+        "SHORT-shifted-0005",
+        "SHORT-shifted-0006",
+        "SHORT-shifted-0007",
+        "SHORT-shifted-0008",
+        "SHORT-shifted-0009",
+        "SHORT-shifted-0010",
+        "SHORT-shifted-0011",
+        "SHORT-shifted-0012",
+        "SHORT-shifted-0013",
+        "SHORT-shifted-0014",
+        "SHORT-shifted-0015",
+        "SHORT-shifted-0016",
+        "SHORT-shifted-0017",
+        "SHORT-shifted-0018",
+        "SHORT-shifted-0019",
+        "SHORT-shifted-0020",
+        "SHORT-shifted-0021",
+        "SHORT-shifted-0022",
+        "SHORT-shifted-0023",
+        "SHORT-shifted-0024",
+        "SHORT-shifted-0025",
+        "SHORT-shifted-0026",
+        "SHORT-shifted-0027",
+        "SHORT-shifted-0028",
+        "SHORT-shifted-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.008428864329561248,
+        "ci95": [
+          -0.02434137381371786,
+          0.006659227785621059
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.01679161033960097,
+        "ci95": [
+          -0.040851800484721604,
+          0.06723156132162575
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -14.54660504726536,
+        "ci95": [
+          -97.29525806028205,
+          42.21141141507047
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "reference": "original",
+      "gamma": 4,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-familiar-0000",
+        "SHORT-familiar-0001",
+        "SHORT-familiar-0002",
+        "SHORT-familiar-0003",
+        "SHORT-familiar-0004",
+        "SHORT-familiar-0005",
+        "SHORT-familiar-0006",
+        "SHORT-familiar-0007",
+        "SHORT-familiar-0008",
+        "SHORT-familiar-0009",
+        "SHORT-familiar-0010",
+        "SHORT-familiar-0011",
+        "SHORT-familiar-0012",
+        "SHORT-familiar-0013",
+        "SHORT-familiar-0014",
+        "SHORT-familiar-0015",
+        "SHORT-familiar-0016",
+        "SHORT-familiar-0017",
+        "SHORT-familiar-0018",
+        "SHORT-familiar-0019",
+        "SHORT-familiar-0020",
+        "SHORT-familiar-0021",
+        "SHORT-familiar-0022",
+        "SHORT-familiar-0023",
+        "SHORT-familiar-0024",
+        "SHORT-familiar-0025",
+        "SHORT-familiar-0026",
+        "SHORT-familiar-0027",
+        "SHORT-familiar-0028",
+        "SHORT-familiar-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": 0.054913698067548866,
+        "ci95": [
+          0.02059706781935925,
+          0.09256762747497549
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.06863593950958724,
+        "ci95": [
+          0.03342233151221147,
+          0.10551996585836913
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -311.50383336450125,
+        "ci95": [
+          -601.7786889936785,
+          -43.35874070675378
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "reference": "original",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0002",
+        "GSM8K-0003",
+        "GSM8K-0004",
+        "GSM8K-0005",
+        "GSM8K-0006",
+        "GSM8K-0007",
+        "GSM8K-0008",
+        "GSM8K-0009",
+        "GSM8K-0010",
+        "GSM8K-0011",
+        "GSM8K-0012",
+        "GSM8K-0013",
+        "GSM8K-0014",
+        "GSM8K-0015",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0018",
+        "GSM8K-0019",
+        "GSM8K-0020",
+        "GSM8K-0021",
+        "GSM8K-0022",
+        "GSM8K-0023",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0027",
+        "GSM8K-0028",
+        "GSM8K-0029",
+        "GSM8K-0030",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0033",
+        "GSM8K-0034",
+        "GSM8K-0035",
+        "GSM8K-0036",
+        "GSM8K-0037",
+        "GSM8K-0038",
+        "GSM8K-0039",
+        "GSM8K-0040",
+        "GSM8K-0041",
+        "GSM8K-0042",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0045",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0048",
+        "GSM8K-0049",
+        "GSM8K-0050",
+        "GSM8K-0051",
+        "GSM8K-0052",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0055",
+        "GSM8K-0056",
+        "GSM8K-0057",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.022385431076097917,
+        "ci95": [
+          -0.04267933318719492,
+          -0.0019545058726597865
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.015570129442080693,
+        "ci95": [
+          -0.02769731942712565,
+          -0.0023284965653931487
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -383.22686050911807,
+        "ci95": [
+          -464.81444939593825,
+          -308.22310693996167
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "reference": "original",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0003",
+        "GSM8K-0007",
+        "GSM8K-0009",
+        "GSM8K-0011",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0039",
+        "GSM8K-0041",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0056",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.02953600107540566,
+        "ci95": [
+          -0.057192630911940184,
+          -0.0009627698684521539
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.014583622734218427,
+        "ci95": [
+          -0.03137588102647707,
+          0.002242990550790306
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -298.17545495219156,
+        "ci95": [
+          -383.57220024202735,
+          -210.88371125273048
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "reference": "original",
+      "gamma": 4,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-shifted-0000",
+        "SHORT-shifted-0001",
+        "SHORT-shifted-0002",
+        "SHORT-shifted-0003",
+        "SHORT-shifted-0004",
+        "SHORT-shifted-0005",
+        "SHORT-shifted-0006",
+        "SHORT-shifted-0007",
+        "SHORT-shifted-0008",
+        "SHORT-shifted-0009",
+        "SHORT-shifted-0010",
+        "SHORT-shifted-0011",
+        "SHORT-shifted-0012",
+        "SHORT-shifted-0013",
+        "SHORT-shifted-0014",
+        "SHORT-shifted-0015",
+        "SHORT-shifted-0016",
+        "SHORT-shifted-0017",
+        "SHORT-shifted-0018",
+        "SHORT-shifted-0019",
+        "SHORT-shifted-0020",
+        "SHORT-shifted-0021",
+        "SHORT-shifted-0022",
+        "SHORT-shifted-0023",
+        "SHORT-shifted-0024",
+        "SHORT-shifted-0025",
+        "SHORT-shifted-0026",
+        "SHORT-shifted-0027",
+        "SHORT-shifted-0028",
+        "SHORT-shifted-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.018084321762797617,
+        "ci95": [
+          -0.038279060823756275,
+          0.00016686262912141592
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.012673870826867883,
+        "ci95": [
+          -0.03100535781532102,
+          0.05856101121940571
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -123.39177831793978,
+        "ci95": [
+          -274.35209632705664,
+          4.101840879666243
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "reference": "off_6304",
+      "gamma": 2,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-familiar-0000",
+        "SHORT-familiar-0001",
+        "SHORT-familiar-0002",
+        "SHORT-familiar-0003",
+        "SHORT-familiar-0004",
+        "SHORT-familiar-0005",
+        "SHORT-familiar-0006",
+        "SHORT-familiar-0007",
+        "SHORT-familiar-0008",
+        "SHORT-familiar-0009",
+        "SHORT-familiar-0010",
+        "SHORT-familiar-0011",
+        "SHORT-familiar-0012",
+        "SHORT-familiar-0013",
+        "SHORT-familiar-0014",
+        "SHORT-familiar-0015",
+        "SHORT-familiar-0016",
+        "SHORT-familiar-0017",
+        "SHORT-familiar-0018",
+        "SHORT-familiar-0019",
+        "SHORT-familiar-0020",
+        "SHORT-familiar-0021",
+        "SHORT-familiar-0022",
+        "SHORT-familiar-0023",
+        "SHORT-familiar-0024",
+        "SHORT-familiar-0025",
+        "SHORT-familiar-0026",
+        "SHORT-familiar-0027",
+        "SHORT-familiar-0028",
+        "SHORT-familiar-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.01144416708348317,
+        "ci95": [
+          -0.02587541521639606,
+          0.0018891761220435615
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.02079152731326639,
+        "ci95": [
+          -0.04473607002135973,
+          0.0026091016137973193
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 24.43391489020246,
+        "ci95": [
+          -70.83930218407961,
+          113.92491216460849
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "reference": "off_6304",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0002",
+        "GSM8K-0003",
+        "GSM8K-0004",
+        "GSM8K-0005",
+        "GSM8K-0006",
+        "GSM8K-0007",
+        "GSM8K-0008",
+        "GSM8K-0009",
+        "GSM8K-0010",
+        "GSM8K-0011",
+        "GSM8K-0012",
+        "GSM8K-0013",
+        "GSM8K-0014",
+        "GSM8K-0015",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0018",
+        "GSM8K-0019",
+        "GSM8K-0020",
+        "GSM8K-0021",
+        "GSM8K-0022",
+        "GSM8K-0023",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0027",
+        "GSM8K-0028",
+        "GSM8K-0029",
+        "GSM8K-0030",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0033",
+        "GSM8K-0034",
+        "GSM8K-0035",
+        "GSM8K-0036",
+        "GSM8K-0037",
+        "GSM8K-0038",
+        "GSM8K-0039",
+        "GSM8K-0040",
+        "GSM8K-0041",
+        "GSM8K-0042",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0045",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0048",
+        "GSM8K-0049",
+        "GSM8K-0050",
+        "GSM8K-0051",
+        "GSM8K-0052",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0055",
+        "GSM8K-0056",
+        "GSM8K-0057",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.02562106556255339,
+        "ci95": [
+          -0.03436511586441852,
+          -0.016799898233286308
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.030874327436251847,
+        "ci95": [
+          -0.042950871891165136,
+          -0.018669881626400108
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 84.56408588584372,
+        "ci95": [
+          46.27568597028563,
+          123.15311109822997
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "reference": "off_6304",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0003",
+        "GSM8K-0007",
+        "GSM8K-0009",
+        "GSM8K-0011",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0039",
+        "GSM8K-0041",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0056",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.026111922348873606,
+        "ci95": [
+          -0.04002242191983843,
+          -0.013654384091769816
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.024142275350854003,
+        "ci95": [
+          -0.04528477762670358,
+          -0.0036372415161117218
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 56.164420739757134,
+        "ci95": [
+          8.128577679144655,
+          109.35602587763559
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "reference": "off_6304",
+      "gamma": 2,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-shifted-0000",
+        "SHORT-shifted-0001",
+        "SHORT-shifted-0002",
+        "SHORT-shifted-0003",
+        "SHORT-shifted-0004",
+        "SHORT-shifted-0005",
+        "SHORT-shifted-0006",
+        "SHORT-shifted-0007",
+        "SHORT-shifted-0008",
+        "SHORT-shifted-0009",
+        "SHORT-shifted-0010",
+        "SHORT-shifted-0011",
+        "SHORT-shifted-0012",
+        "SHORT-shifted-0013",
+        "SHORT-shifted-0014",
+        "SHORT-shifted-0015",
+        "SHORT-shifted-0016",
+        "SHORT-shifted-0017",
+        "SHORT-shifted-0018",
+        "SHORT-shifted-0019",
+        "SHORT-shifted-0020",
+        "SHORT-shifted-0021",
+        "SHORT-shifted-0022",
+        "SHORT-shifted-0023",
+        "SHORT-shifted-0024",
+        "SHORT-shifted-0025",
+        "SHORT-shifted-0026",
+        "SHORT-shifted-0027",
+        "SHORT-shifted-0028",
+        "SHORT-shifted-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.0174243964113292,
+        "ci95": [
+          -0.029025418717362285,
+          -0.006443583465951491
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.00231590211943844,
+        "ci95": [
+          -0.042318501106989856,
+          0.02885766363109275
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 19.366294388116046,
+        "ci95": [
+          -56.9513653441633,
+          109.084609225368
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "reference": "off_6304",
+      "gamma": 4,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-familiar-0000",
+        "SHORT-familiar-0001",
+        "SHORT-familiar-0002",
+        "SHORT-familiar-0003",
+        "SHORT-familiar-0004",
+        "SHORT-familiar-0005",
+        "SHORT-familiar-0006",
+        "SHORT-familiar-0007",
+        "SHORT-familiar-0008",
+        "SHORT-familiar-0009",
+        "SHORT-familiar-0010",
+        "SHORT-familiar-0011",
+        "SHORT-familiar-0012",
+        "SHORT-familiar-0013",
+        "SHORT-familiar-0014",
+        "SHORT-familiar-0015",
+        "SHORT-familiar-0016",
+        "SHORT-familiar-0017",
+        "SHORT-familiar-0018",
+        "SHORT-familiar-0019",
+        "SHORT-familiar-0020",
+        "SHORT-familiar-0021",
+        "SHORT-familiar-0022",
+        "SHORT-familiar-0023",
+        "SHORT-familiar-0024",
+        "SHORT-familiar-0025",
+        "SHORT-familiar-0026",
+        "SHORT-familiar-0027",
+        "SHORT-familiar-0028",
+        "SHORT-familiar-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": 0.014039847235869263,
+        "ci95": [
+          0.0006288185801674702,
+          0.02880007789878013
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.03204121129326054,
+        "ci95": [
+          0.004207211449500509,
+          0.05986611885259313
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -126.99733486612479,
+        "ci95": [
+          -303.36000933493773,
+          27.80439718468779
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "reference": "off_6304",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0002",
+        "GSM8K-0003",
+        "GSM8K-0004",
+        "GSM8K-0005",
+        "GSM8K-0006",
+        "GSM8K-0007",
+        "GSM8K-0008",
+        "GSM8K-0009",
+        "GSM8K-0010",
+        "GSM8K-0011",
+        "GSM8K-0012",
+        "GSM8K-0013",
+        "GSM8K-0014",
+        "GSM8K-0015",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0018",
+        "GSM8K-0019",
+        "GSM8K-0020",
+        "GSM8K-0021",
+        "GSM8K-0022",
+        "GSM8K-0023",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0027",
+        "GSM8K-0028",
+        "GSM8K-0029",
+        "GSM8K-0030",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0033",
+        "GSM8K-0034",
+        "GSM8K-0035",
+        "GSM8K-0036",
+        "GSM8K-0037",
+        "GSM8K-0038",
+        "GSM8K-0039",
+        "GSM8K-0040",
+        "GSM8K-0041",
+        "GSM8K-0042",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0045",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0048",
+        "GSM8K-0049",
+        "GSM8K-0050",
+        "GSM8K-0051",
+        "GSM8K-0052",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0055",
+        "GSM8K-0056",
+        "GSM8K-0057",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.04102271386335221,
+        "ci95": [
+          -0.05544173494277869,
+          -0.02783349609189081
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.025150973409070465,
+        "ci95": [
+          -0.037479189545312375,
+          -0.013302357581698267
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 119.44432142239134,
+        "ci95": [
+          66.76581332519459,
+          176.45200669752114
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "reference": "off_6304",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0003",
+        "GSM8K-0007",
+        "GSM8K-0009",
+        "GSM8K-0011",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0039",
+        "GSM8K-0041",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0056",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.047615842199874914,
+        "ci95": [
+          -0.0729505043365944,
+          -0.02425745089901586
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.022252832002111034,
+        "ci95": [
+          -0.04292747345766555,
+          -0.004141830776484279
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 139.57090812618844,
+        "ci95": [
+          60.789018138257234,
+          231.05177183660962
+        ]
+      }
+    },
+    {
+      "draft": "on_6304",
+      "reference": "off_6304",
+      "gamma": 4,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-shifted-0000",
+        "SHORT-shifted-0001",
+        "SHORT-shifted-0002",
+        "SHORT-shifted-0003",
+        "SHORT-shifted-0004",
+        "SHORT-shifted-0005",
+        "SHORT-shifted-0006",
+        "SHORT-shifted-0007",
+        "SHORT-shifted-0008",
+        "SHORT-shifted-0009",
+        "SHORT-shifted-0010",
+        "SHORT-shifted-0011",
+        "SHORT-shifted-0012",
+        "SHORT-shifted-0013",
+        "SHORT-shifted-0014",
+        "SHORT-shifted-0015",
+        "SHORT-shifted-0016",
+        "SHORT-shifted-0017",
+        "SHORT-shifted-0018",
+        "SHORT-shifted-0019",
+        "SHORT-shifted-0020",
+        "SHORT-shifted-0021",
+        "SHORT-shifted-0022",
+        "SHORT-shifted-0023",
+        "SHORT-shifted-0024",
+        "SHORT-shifted-0025",
+        "SHORT-shifted-0026",
+        "SHORT-shifted-0027",
+        "SHORT-shifted-0028",
+        "SHORT-shifted-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.03873026770034793,
+        "ci95": [
+          -0.06285025455393338,
+          -0.016550147993055483
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.019282000376730002,
+        "ci95": [
+          -0.04043491363115817,
+          0.0030528830227500316
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -27.087751620759548,
+        "ci95": [
+          -103.89548834017963,
+          39.410154324456634
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "reference": "off_6305",
+      "gamma": 2,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-familiar-0000",
+        "SHORT-familiar-0001",
+        "SHORT-familiar-0002",
+        "SHORT-familiar-0003",
+        "SHORT-familiar-0004",
+        "SHORT-familiar-0005",
+        "SHORT-familiar-0006",
+        "SHORT-familiar-0007",
+        "SHORT-familiar-0008",
+        "SHORT-familiar-0009",
+        "SHORT-familiar-0010",
+        "SHORT-familiar-0011",
+        "SHORT-familiar-0012",
+        "SHORT-familiar-0013",
+        "SHORT-familiar-0014",
+        "SHORT-familiar-0015",
+        "SHORT-familiar-0016",
+        "SHORT-familiar-0017",
+        "SHORT-familiar-0018",
+        "SHORT-familiar-0019",
+        "SHORT-familiar-0020",
+        "SHORT-familiar-0021",
+        "SHORT-familiar-0022",
+        "SHORT-familiar-0023",
+        "SHORT-familiar-0024",
+        "SHORT-familiar-0025",
+        "SHORT-familiar-0026",
+        "SHORT-familiar-0027",
+        "SHORT-familiar-0028",
+        "SHORT-familiar-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": 0.010562764767493071,
+        "ci95": [
+          -0.008990182136448088,
+          0.029978413327610497
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.01569134419259388,
+        "ci95": [
+          -0.05272242516897084,
+          0.028012003039046374
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -6.626180786406621,
+        "ci95": [
+          -166.15896681343054,
+          163.56147659326464
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "reference": "off_6305",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0002",
+        "GSM8K-0003",
+        "GSM8K-0004",
+        "GSM8K-0005",
+        "GSM8K-0006",
+        "GSM8K-0007",
+        "GSM8K-0008",
+        "GSM8K-0009",
+        "GSM8K-0010",
+        "GSM8K-0011",
+        "GSM8K-0012",
+        "GSM8K-0013",
+        "GSM8K-0014",
+        "GSM8K-0015",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0018",
+        "GSM8K-0019",
+        "GSM8K-0020",
+        "GSM8K-0021",
+        "GSM8K-0022",
+        "GSM8K-0023",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0027",
+        "GSM8K-0028",
+        "GSM8K-0029",
+        "GSM8K-0030",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0033",
+        "GSM8K-0034",
+        "GSM8K-0035",
+        "GSM8K-0036",
+        "GSM8K-0037",
+        "GSM8K-0038",
+        "GSM8K-0039",
+        "GSM8K-0040",
+        "GSM8K-0041",
+        "GSM8K-0042",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0045",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0048",
+        "GSM8K-0049",
+        "GSM8K-0050",
+        "GSM8K-0051",
+        "GSM8K-0052",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0055",
+        "GSM8K-0056",
+        "GSM8K-0057",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.0027710551067632316,
+        "ci95": [
+          -0.011313361835414773,
+          0.005538810229960003
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.019871463226755925,
+        "ci95": [
+          -0.029370088374566963,
+          -0.009741743833935888
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -32.08637583302334,
+        "ci95": [
+          -61.68828233883694,
+          -1.9289421430101625
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "reference": "off_6305",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0003",
+        "GSM8K-0007",
+        "GSM8K-0009",
+        "GSM8K-0011",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0039",
+        "GSM8K-0041",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0056",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": 0.0022150480918587956,
+        "ci95": [
+          -0.009179835913223796,
+          0.013883808476467634
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.013082309772494471,
+        "ci95": [
+          -0.027674265434740292,
+          0.0021921264046414852
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -42.133515543052454,
+        "ci95": [
+          -92.86402527914129,
+          10.048454350938599
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "reference": "off_6305",
+      "gamma": 2,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-shifted-0000",
+        "SHORT-shifted-0001",
+        "SHORT-shifted-0002",
+        "SHORT-shifted-0003",
+        "SHORT-shifted-0004",
+        "SHORT-shifted-0005",
+        "SHORT-shifted-0006",
+        "SHORT-shifted-0007",
+        "SHORT-shifted-0008",
+        "SHORT-shifted-0009",
+        "SHORT-shifted-0010",
+        "SHORT-shifted-0011",
+        "SHORT-shifted-0012",
+        "SHORT-shifted-0013",
+        "SHORT-shifted-0014",
+        "SHORT-shifted-0015",
+        "SHORT-shifted-0016",
+        "SHORT-shifted-0017",
+        "SHORT-shifted-0018",
+        "SHORT-shifted-0019",
+        "SHORT-shifted-0020",
+        "SHORT-shifted-0021",
+        "SHORT-shifted-0022",
+        "SHORT-shifted-0023",
+        "SHORT-shifted-0024",
+        "SHORT-shifted-0025",
+        "SHORT-shifted-0026",
+        "SHORT-shifted-0027",
+        "SHORT-shifted-0028",
+        "SHORT-shifted-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": 0.004991051046207895,
+        "ci95": [
+          -0.008744214974035842,
+          0.0178461021927353
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.0152801151191434,
+        "ci95": [
+          -0.009514361015614795,
+          0.045086890191486706
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -34.96619582680677,
+        "ci95": [
+          -105.31550812835728,
+          39.59623428064032
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "reference": "off_6305",
+      "gamma": 4,
+      "domain": "familiar",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-familiar-0000",
+        "SHORT-familiar-0001",
+        "SHORT-familiar-0002",
+        "SHORT-familiar-0003",
+        "SHORT-familiar-0004",
+        "SHORT-familiar-0005",
+        "SHORT-familiar-0006",
+        "SHORT-familiar-0007",
+        "SHORT-familiar-0008",
+        "SHORT-familiar-0009",
+        "SHORT-familiar-0010",
+        "SHORT-familiar-0011",
+        "SHORT-familiar-0012",
+        "SHORT-familiar-0013",
+        "SHORT-familiar-0014",
+        "SHORT-familiar-0015",
+        "SHORT-familiar-0016",
+        "SHORT-familiar-0017",
+        "SHORT-familiar-0018",
+        "SHORT-familiar-0019",
+        "SHORT-familiar-0020",
+        "SHORT-familiar-0021",
+        "SHORT-familiar-0022",
+        "SHORT-familiar-0023",
+        "SHORT-familiar-0024",
+        "SHORT-familiar-0025",
+        "SHORT-familiar-0026",
+        "SHORT-familiar-0027",
+        "SHORT-familiar-0028",
+        "SHORT-familiar-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": 0.010289004418693737,
+        "ci95": [
+          -0.004650229165780548,
+          0.0263714258166025
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.007823300420520485,
+        "ci95": [
+          -0.022659920233380572,
+          0.03894228222304839
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -35.007416062095785,
+        "ci95": [
+          -142.10236428550468,
+          96.46392302248051
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "reference": "off_6305",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 60,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0002",
+        "GSM8K-0003",
+        "GSM8K-0004",
+        "GSM8K-0005",
+        "GSM8K-0006",
+        "GSM8K-0007",
+        "GSM8K-0008",
+        "GSM8K-0009",
+        "GSM8K-0010",
+        "GSM8K-0011",
+        "GSM8K-0012",
+        "GSM8K-0013",
+        "GSM8K-0014",
+        "GSM8K-0015",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0018",
+        "GSM8K-0019",
+        "GSM8K-0020",
+        "GSM8K-0021",
+        "GSM8K-0022",
+        "GSM8K-0023",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0027",
+        "GSM8K-0028",
+        "GSM8K-0029",
+        "GSM8K-0030",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0033",
+        "GSM8K-0034",
+        "GSM8K-0035",
+        "GSM8K-0036",
+        "GSM8K-0037",
+        "GSM8K-0038",
+        "GSM8K-0039",
+        "GSM8K-0040",
+        "GSM8K-0041",
+        "GSM8K-0042",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0045",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0048",
+        "GSM8K-0049",
+        "GSM8K-0050",
+        "GSM8K-0051",
+        "GSM8K-0052",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0055",
+        "GSM8K-0056",
+        "GSM8K-0057",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.0030678552621228317,
+        "ci95": [
+          -0.018031898689109087,
+          0.011595484005177053
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.008565974007586075,
+        "ci95": [
+          -0.01910886191377465,
+          0.0012131524341099694
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -38.77752331754891,
+        "ci95": [
+          -88.65920472449966,
+          14.667891101986672
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "reference": "off_6305",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": true,
+      "prompts": 24,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0003",
+        "GSM8K-0007",
+        "GSM8K-0009",
+        "GSM8K-0011",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0024",
+        "GSM8K-0025",
+        "GSM8K-0026",
+        "GSM8K-0031",
+        "GSM8K-0032",
+        "GSM8K-0039",
+        "GSM8K-0041",
+        "GSM8K-0043",
+        "GSM8K-0044",
+        "GSM8K-0046",
+        "GSM8K-0047",
+        "GSM8K-0053",
+        "GSM8K-0054",
+        "GSM8K-0056",
+        "GSM8K-0058",
+        "GSM8K-0059"
+      ],
+      "throughput_ratio": {
+        "estimate": 0.0009032943695551632,
+        "ci95": [
+          -0.016943305047118724,
+          0.019042029218905604
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": -0.009895061525040827,
+        "ci95": [
+          -0.022437726625533914,
+          0.002219030343704708
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": -48.758852829148054,
+        "ci95": [
+          -113.4375159913058,
+          15.91569179508942
+        ]
+      }
+    },
+    {
+      "draft": "on_6305",
+      "reference": "off_6305",
+      "gamma": 4,
+      "domain": "shifted",
+      "diagnostic": false,
+      "prompts": 30,
+      "prompt_ids": [
+        "SHORT-shifted-0000",
+        "SHORT-shifted-0001",
+        "SHORT-shifted-0002",
+        "SHORT-shifted-0003",
+        "SHORT-shifted-0004",
+        "SHORT-shifted-0005",
+        "SHORT-shifted-0006",
+        "SHORT-shifted-0007",
+        "SHORT-shifted-0008",
+        "SHORT-shifted-0009",
+        "SHORT-shifted-0010",
+        "SHORT-shifted-0011",
+        "SHORT-shifted-0012",
+        "SHORT-shifted-0013",
+        "SHORT-shifted-0014",
+        "SHORT-shifted-0015",
+        "SHORT-shifted-0016",
+        "SHORT-shifted-0017",
+        "SHORT-shifted-0018",
+        "SHORT-shifted-0019",
+        "SHORT-shifted-0020",
+        "SHORT-shifted-0021",
+        "SHORT-shifted-0022",
+        "SHORT-shifted-0023",
+        "SHORT-shifted-0024",
+        "SHORT-shifted-0025",
+        "SHORT-shifted-0026",
+        "SHORT-shifted-0027",
+        "SHORT-shifted-0028",
+        "SHORT-shifted-0029"
+      ],
+      "throughput_ratio": {
+        "estimate": 0.006354786715438432,
+        "ci95": [
+          -0.015565582448894078,
+          0.028852737477532284
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.0035493042610480474,
+        "ci95": [
+          -0.02490070775210964,
+          0.03271462441894415
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 5.228872050065547,
+        "ci95": [
+          -61.49593743641168,
+          86.66245223558988
+        ]
+      }
+    },
+    {
+      "draft": "off_6304_unmerged",
+      "reference": "off_6304",
+      "gamma": 2,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 24,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0002",
+        "GSM8K-0003",
+        "GSM8K-0004",
+        "GSM8K-0005",
+        "GSM8K-0006",
+        "GSM8K-0007",
+        "GSM8K-0008",
+        "GSM8K-0009",
+        "GSM8K-0010",
+        "GSM8K-0011",
+        "GSM8K-0012",
+        "GSM8K-0013",
+        "GSM8K-0014",
+        "GSM8K-0015",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0018",
+        "GSM8K-0019",
+        "GSM8K-0020",
+        "GSM8K-0021",
+        "GSM8K-0022",
+        "GSM8K-0023"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.1882380062643294,
+        "ci95": [
+          -0.20144279286717584,
+          -0.176325633522917
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.0016628710513917344,
+        "ci95": [
+          0.0,
+          0.004583803286213288
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 1187.666477305659,
+        "ci95": [
+          1090.4607095152035,
+          1300.88943576975
+        ]
+      }
+    },
+    {
+      "draft": "off_6304_unmerged",
+      "reference": "off_6304",
+      "gamma": 4,
+      "domain": "math",
+      "diagnostic": false,
+      "prompts": 24,
+      "prompt_ids": [
+        "GSM8K-0000",
+        "GSM8K-0001",
+        "GSM8K-0002",
+        "GSM8K-0003",
+        "GSM8K-0004",
+        "GSM8K-0005",
+        "GSM8K-0006",
+        "GSM8K-0007",
+        "GSM8K-0008",
+        "GSM8K-0009",
+        "GSM8K-0010",
+        "GSM8K-0011",
+        "GSM8K-0012",
+        "GSM8K-0013",
+        "GSM8K-0014",
+        "GSM8K-0015",
+        "GSM8K-0016",
+        "GSM8K-0017",
+        "GSM8K-0018",
+        "GSM8K-0019",
+        "GSM8K-0020",
+        "GSM8K-0021",
+        "GSM8K-0022",
+        "GSM8K-0023"
+      ],
+      "throughput_ratio": {
+        "estimate": -0.2124643338005917,
+        "ci95": [
+          -0.22363888927084463,
+          -0.20162457740745343
+        ]
+      },
+      "acceptance_examined": {
+        "estimate": 0.00042859664876426784,
+        "ci95": [
+          -0.0008467745949965799,
+          0.0021688302385245214
+        ]
+      },
+      "speculative_latency_ms": {
+        "estimate": 1323.274204104867,
+        "ci95": [
+          1216.5172028960114,
+          1431.574090087694
+        ]
+      }
+    }
+  ]
+}

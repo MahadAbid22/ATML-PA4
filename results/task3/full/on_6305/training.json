@@ -1,0 +1,1322 @@
+{
+  "method": "on",
+  "seed": 6305,
+  "smoke": false,
+  "quotas": {
+    "math": 30000,
+    "short": 10000
+  },
+  "updates": [
+    {
+      "teacher_scored_tokens_total": 256,
+      "tokens_this_update": 256,
+      "loss": 0.127277672290802,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7961865663528442,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 512,
+      "tokens_this_update": 256,
+      "loss": 0.16726702451705933,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.742365300655365,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 768,
+      "tokens_this_update": 256,
+      "loss": 0.19141918420791626,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.8989713788032532,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 1024,
+      "tokens_this_update": 256,
+      "loss": 0.3175038993358612,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.8990318775177002,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 1280,
+      "tokens_this_update": 256,
+      "loss": 0.1958875060081482,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7286595106124878,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 1536,
+      "tokens_this_update": 256,
+      "loss": 0.221268892288208,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 1.0548374652862549,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 1792,
+      "tokens_this_update": 256,
+      "loss": 0.2991895377635956,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 1.0233237743377686,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 2048,
+      "tokens_this_update": 256,
+      "loss": 0.1364332139492035,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6024268269538879,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 2304,
+      "tokens_this_update": 256,
+      "loss": 0.270985871553421,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.9582210779190063,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 2560,
+      "tokens_this_update": 256,
+      "loss": 0.1866770088672638,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7347954511642456,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 2816,
+      "tokens_this_update": 256,
+      "loss": 0.27067577838897705,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.633612334728241,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 3072,
+      "tokens_this_update": 256,
+      "loss": 0.16127052903175354,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5272827744483948,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 3328,
+      "tokens_this_update": 256,
+      "loss": 0.3160632848739624,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.8805152773857117,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 3584,
+      "tokens_this_update": 256,
+      "loss": 0.16086715459823608,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.8657534718513489,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 3840,
+      "tokens_this_update": 256,
+      "loss": 0.2089836150407791,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7276047468185425,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 4096,
+      "tokens_this_update": 256,
+      "loss": 0.15044742822647095,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.9690389633178711,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 4352,
+      "tokens_this_update": 256,
+      "loss": 0.3116680383682251,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.9797728061676025,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 4608,
+      "tokens_this_update": 256,
+      "loss": 0.07472074776887894,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.47223567962646484,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 4864,
+      "tokens_this_update": 256,
+      "loss": 0.03131209686398506,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.279893159866333,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 5120,
+      "tokens_this_update": 256,
+      "loss": 0.08778418600559235,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.4533534348011017,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 5376,
+      "tokens_this_update": 256,
+      "loss": 0.21838276088237762,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.645050048828125,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 5632,
+      "tokens_this_update": 256,
+      "loss": 0.20401543378829956,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.718712329864502,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 5888,
+      "tokens_this_update": 256,
+      "loss": 0.27481555938720703,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6615085005760193,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 6144,
+      "tokens_this_update": 256,
+      "loss": 0.2004193514585495,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.893280565738678,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 6400,
+      "tokens_this_update": 256,
+      "loss": 0.14966778457164764,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.4859728217124939,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 6656,
+      "tokens_this_update": 256,
+      "loss": 0.2481466382741928,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.8342969417572021,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 6912,
+      "tokens_this_update": 256,
+      "loss": 0.15151606500148773,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5099326372146606,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 7168,
+      "tokens_this_update": 256,
+      "loss": 0.1680702269077301,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 1.063576340675354,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 7424,
+      "tokens_this_update": 256,
+      "loss": 0.055009081959724426,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.37736114859580994,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 7680,
+      "tokens_this_update": 256,
+      "loss": 0.2117396742105484,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7154183983802795,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 7936,
+      "tokens_this_update": 256,
+      "loss": 0.14027747511863708,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6062052249908447,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 8192,
+      "tokens_this_update": 256,
+      "loss": 0.19490225613117218,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5861707329750061,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 8448,
+      "tokens_this_update": 256,
+      "loss": 0.1961871087551117,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.714949369430542,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 8704,
+      "tokens_this_update": 256,
+      "loss": 0.10207536816596985,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5055150985717773,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 8960,
+      "tokens_this_update": 256,
+      "loss": 0.3935798406600952,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.8166553378105164,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 9216,
+      "tokens_this_update": 256,
+      "loss": 0.18318888545036316,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.49911418557167053,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 9472,
+      "tokens_this_update": 256,
+      "loss": 0.19931085407733917,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7322825789451599,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 9728,
+      "tokens_this_update": 256,
+      "loss": 0.2195349931716919,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5593301653862,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 9984,
+      "tokens_this_update": 256,
+      "loss": 0.12549349665641785,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7613153457641602,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 10240,
+      "tokens_this_update": 256,
+      "loss": 0.2656179666519165,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.54795902967453,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 10496,
+      "tokens_this_update": 256,
+      "loss": 0.11579051613807678,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5182715654373169,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 10752,
+      "tokens_this_update": 256,
+      "loss": 0.14543084800243378,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5591079592704773,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 11008,
+      "tokens_this_update": 256,
+      "loss": 0.2804396450519562,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7376351952552795,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 11264,
+      "tokens_this_update": 256,
+      "loss": 0.334096759557724,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7450801730155945,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 11520,
+      "tokens_this_update": 256,
+      "loss": 0.14599424600601196,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7059459686279297,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 11776,
+      "tokens_this_update": 256,
+      "loss": 0.17759475111961365,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6414918303489685,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 12032,
+      "tokens_this_update": 256,
+      "loss": 0.1444886028766632,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5392748713493347,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 12288,
+      "tokens_this_update": 256,
+      "loss": 0.22696946561336517,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6139427423477173,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 12544,
+      "tokens_this_update": 256,
+      "loss": 0.16160012781620026,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.733660101890564,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 12800,
+      "tokens_this_update": 256,
+      "loss": 0.20410245656967163,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6101629137992859,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 13056,
+      "tokens_this_update": 256,
+      "loss": 0.23079505562782288,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5238170623779297,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 13312,
+      "tokens_this_update": 256,
+      "loss": 0.11708002537488937,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5039758682250977,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 13568,
+      "tokens_this_update": 256,
+      "loss": 0.2002066820859909,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6056411862373352,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 13824,
+      "tokens_this_update": 256,
+      "loss": 0.16058000922203064,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.542352020740509,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 14080,
+      "tokens_this_update": 256,
+      "loss": 0.08345901221036911,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.4261956214904785,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 14336,
+      "tokens_this_update": 256,
+      "loss": 0.20696628093719482,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.47218233346939087,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 14592,
+      "tokens_this_update": 256,
+      "loss": 0.24286755919456482,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6405988335609436,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 14848,
+      "tokens_this_update": 256,
+      "loss": 0.07893781363964081,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.4976036250591278,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 15104,
+      "tokens_this_update": 256,
+      "loss": 0.1776978075504303,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5688824653625488,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 15360,
+      "tokens_this_update": 256,
+      "loss": 0.09419822692871094,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.46215254068374634,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 15616,
+      "tokens_this_update": 256,
+      "loss": 0.21454662084579468,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.9479204416275024,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 15872,
+      "tokens_this_update": 256,
+      "loss": 0.14882592856884003,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6264976859092712,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 16128,
+      "tokens_this_update": 256,
+      "loss": 0.1377388834953308,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6287153959274292,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 16384,
+      "tokens_this_update": 256,
+      "loss": 0.055128417909145355,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.39966270327568054,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 16640,
+      "tokens_this_update": 256,
+      "loss": 0.25518369674682617,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6969440579414368,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 16896,
+      "tokens_this_update": 256,
+      "loss": 0.1668476015329361,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.500709593296051,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 17152,
+      "tokens_this_update": 256,
+      "loss": 0.13739857077598572,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6527079939842224,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 17408,
+      "tokens_this_update": 256,
+      "loss": 0.11308252811431885,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5052632689476013,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 17664,
+      "tokens_this_update": 256,
+      "loss": 0.09180203080177307,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.37316933274269104,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 17920,
+      "tokens_this_update": 256,
+      "loss": 0.1340552270412445,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5158203840255737,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 18176,
+      "tokens_this_update": 256,
+      "loss": 0.2578633725643158,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.8443019986152649,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 18432,
+      "tokens_this_update": 256,
+      "loss": 0.1725989431142807,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6590516567230225,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 18688,
+      "tokens_this_update": 256,
+      "loss": 0.17728087306022644,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5668672323226929,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 18944,
+      "tokens_this_update": 256,
+      "loss": 0.15182223916053772,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.692722737789154,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 19200,
+      "tokens_this_update": 256,
+      "loss": 0.056857217103242874,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.3590393364429474,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 19456,
+      "tokens_this_update": 256,
+      "loss": 0.17081394791603088,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7200157642364502,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 19712,
+      "tokens_this_update": 256,
+      "loss": 0.08113349229097366,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.33269062638282776,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 19968,
+      "tokens_this_update": 256,
+      "loss": 0.09397836774587631,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6100078225135803,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 20224,
+      "tokens_this_update": 256,
+      "loss": 0.0901988074183464,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7081766128540039,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 20480,
+      "tokens_this_update": 256,
+      "loss": 0.1170511245727539,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.516904890537262,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 20736,
+      "tokens_this_update": 256,
+      "loss": 0.11965916305780411,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.4607490301132202,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 20992,
+      "tokens_this_update": 256,
+      "loss": 0.18279090523719788,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6324440836906433,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 21248,
+      "tokens_this_update": 256,
+      "loss": 0.18719369173049927,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5076721906661987,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 21504,
+      "tokens_this_update": 256,
+      "loss": 0.2351721227169037,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7237868905067444,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 21760,
+      "tokens_this_update": 256,
+      "loss": 0.17976735532283783,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5206128358840942,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 22016,
+      "tokens_this_update": 256,
+      "loss": 0.05769147723913193,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.29740777611732483,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 22272,
+      "tokens_this_update": 256,
+      "loss": 0.03570039942860603,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.286015123128891,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 22528,
+      "tokens_this_update": 256,
+      "loss": 0.2503916025161743,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6162770390510559,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 22784,
+      "tokens_this_update": 256,
+      "loss": 0.08774983882904053,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.3579537868499756,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 23040,
+      "tokens_this_update": 256,
+      "loss": 0.3074953258037567,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 1.2079002857208252,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 23296,
+      "tokens_this_update": 256,
+      "loss": 0.10802523791790009,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5278114080429077,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 23552,
+      "tokens_this_update": 256,
+      "loss": 0.1055620089173317,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7234870195388794,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 23808,
+      "tokens_this_update": 256,
+      "loss": 0.08413384854793549,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5466312766075134,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 24064,
+      "tokens_this_update": 256,
+      "loss": 0.19997289776802063,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6655688285827637,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 24320,
+      "tokens_this_update": 256,
+      "loss": 0.1352977752685547,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.49034732580184937,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 24576,
+      "tokens_this_update": 256,
+      "loss": 0.11531266570091248,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6954277753829956,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 24832,
+      "tokens_this_update": 256,
+      "loss": 0.06796800345182419,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.43041783571243286,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 25088,
+      "tokens_this_update": 256,
+      "loss": 0.10535895079374313,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6061781644821167,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 25344,
+      "tokens_this_update": 256,
+      "loss": 0.12176225334405899,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.4894370436668396,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 25600,
+      "tokens_this_update": 256,
+      "loss": 0.24766342341899872,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6864544153213501,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 25856,
+      "tokens_this_update": 256,
+      "loss": 0.14487217366695404,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6392629742622375,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 26112,
+      "tokens_this_update": 256,
+      "loss": 0.10439227521419525,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5157510042190552,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 26368,
+      "tokens_this_update": 256,
+      "loss": 0.23400484025478363,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5855292081832886,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 26624,
+      "tokens_this_update": 256,
+      "loss": 0.22539395093917847,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6265718340873718,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 26880,
+      "tokens_this_update": 256,
+      "loss": 0.19501946866512299,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5410243272781372,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 27136,
+      "tokens_this_update": 256,
+      "loss": 0.4374922215938568,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.9566572904586792,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 27392,
+      "tokens_this_update": 256,
+      "loss": 0.21004636585712433,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5327810049057007,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 27648,
+      "tokens_this_update": 256,
+      "loss": 0.1375236064195633,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5338879227638245,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 27904,
+      "tokens_this_update": 256,
+      "loss": 0.07398886233568192,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.3950367271900177,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 28160,
+      "tokens_this_update": 256,
+      "loss": 0.251168429851532,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.493660569190979,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 28416,
+      "tokens_this_update": 256,
+      "loss": 0.1677245795726776,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.39526069164276123,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 28672,
+      "tokens_this_update": 256,
+      "loss": 0.12658283114433289,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.49473196268081665,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 28928,
+      "tokens_this_update": 256,
+      "loss": 0.18501755595207214,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5369963645935059,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 29184,
+      "tokens_this_update": 256,
+      "loss": 0.09948638081550598,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.4911946654319763,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 29440,
+      "tokens_this_update": 256,
+      "loss": 0.21459561586380005,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5866601467132568,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 29696,
+      "tokens_this_update": 256,
+      "loss": 0.15115876495838165,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.8488826751708984,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 29952,
+      "tokens_this_update": 256,
+      "loss": 0.18405576050281525,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5614264607429504,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 30208,
+      "tokens_this_update": 256,
+      "loss": 0.330661803483963,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.9539905786514282,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 30464,
+      "tokens_this_update": 256,
+      "loss": 0.41073673963546753,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 1.256516456604004,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 30720,
+      "tokens_this_update": 256,
+      "loss": 0.3833621144294739,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.926254391670227,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 30976,
+      "tokens_this_update": 256,
+      "loss": 0.3516623377799988,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6690816283226013,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 31232,
+      "tokens_this_update": 256,
+      "loss": 0.3997786045074463,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.905263364315033,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 31488,
+      "tokens_this_update": 256,
+      "loss": 0.32657676935195923,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.9409675002098083,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 31744,
+      "tokens_this_update": 256,
+      "loss": 0.35066694021224976,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.8355730772018433,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 32000,
+      "tokens_this_update": 256,
+      "loss": 0.25310587882995605,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7928633689880371,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 32256,
+      "tokens_this_update": 256,
+      "loss": 0.23452724516391754,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6260762810707092,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 32512,
+      "tokens_this_update": 256,
+      "loss": 0.27033472061157227,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.785407543182373,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 32768,
+      "tokens_this_update": 256,
+      "loss": 0.2633803188800812,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6409762501716614,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 33024,
+      "tokens_this_update": 256,
+      "loss": 0.31740227341651917,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7472658157348633,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 33280,
+      "tokens_this_update": 256,
+      "loss": 0.34825974702835083,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.74802166223526,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 33536,
+      "tokens_this_update": 256,
+      "loss": 0.19085834920406342,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.591142475605011,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 33792,
+      "tokens_this_update": 256,
+      "loss": 0.24667666852474213,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6852065324783325,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 34048,
+      "tokens_this_update": 256,
+      "loss": 0.2825254201889038,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7529217004776001,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 34304,
+      "tokens_this_update": 256,
+      "loss": 0.28969714045524597,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.8870322108268738,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 34560,
+      "tokens_this_update": 256,
+      "loss": 0.2333683967590332,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7469139695167542,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 34816,
+      "tokens_this_update": 256,
+      "loss": 0.24630106985569,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7040390372276306,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 35072,
+      "tokens_this_update": 256,
+      "loss": 0.2910105586051941,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.8746351003646851,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 35328,
+      "tokens_this_update": 256,
+      "loss": 0.25470706820487976,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6834520697593689,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 35584,
+      "tokens_this_update": 256,
+      "loss": 0.18725797533988953,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6288620233535767,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 35840,
+      "tokens_this_update": 256,
+      "loss": 0.1789533495903015,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.643780529499054,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 36096,
+      "tokens_this_update": 256,
+      "loss": 0.15814054012298584,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.485257625579834,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 36352,
+      "tokens_this_update": 256,
+      "loss": 0.1919536590576172,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7401931881904602,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 36608,
+      "tokens_this_update": 256,
+      "loss": 0.16117027401924133,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6066321730613708,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 36864,
+      "tokens_this_update": 256,
+      "loss": 0.19854439795017242,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6904823184013367,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 37120,
+      "tokens_this_update": 256,
+      "loss": 0.1862783282995224,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6171413064002991,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 37376,
+      "tokens_this_update": 256,
+      "loss": 0.14588700234889984,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5172172784805298,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 37632,
+      "tokens_this_update": 256,
+      "loss": 0.21290096640586853,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5891104340553284,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 37888,
+      "tokens_this_update": 256,
+      "loss": 0.2113047093153,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6100866794586182,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 38144,
+      "tokens_this_update": 256,
+      "loss": 0.1890738308429718,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.424421489238739,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 38400,
+      "tokens_this_update": 256,
+      "loss": 0.22333846986293793,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.7668209671974182,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 38656,
+      "tokens_this_update": 256,
+      "loss": 0.20534729957580566,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.6390091180801392,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 38912,
+      "tokens_this_update": 256,
+      "loss": 0.13584168255329132,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.4804905951023102,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 39168,
+      "tokens_this_update": 256,
+      "loss": 0.1960488259792328,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5189535617828369,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 39424,
+      "tokens_this_update": 256,
+      "loss": 0.11464454978704453,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.3558966815471649,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 39680,
+      "tokens_this_update": 256,
+      "loss": 0.16716916859149933,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.4913179874420166,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 39936,
+      "tokens_this_update": 256,
+      "loss": 0.15878012776374817,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 0.5487788319587708,
+      "skipped_overflow": false
+    },
+    {
+      "teacher_scored_tokens_total": 40000,
+      "tokens_this_update": 64,
+      "loss": 0.26280659437179565,
+      "lr": 0.0003,
+      "unclipped_gradient_norm": 1.5272185802459717,
+      "skipped_overflow": false
+    }
+  ],
+  "seconds_by_stage": {
+    "student_rollout": 1222.7428174530505,
+    "teacher_scoring": 41.86199258180568,
+    "backward": 145.58492174971616,
+    "optimizer": 0.8425403815926984
+  },
+  "training_seconds": 1412.4427689750446,
+  "merge_seconds": 0.007151554978918284,
+  "merge_max_abs": 0.265625,
+  "merge_rmse": 0.011864086613059044,
+  "peak_allocated_bytes": 4813075456,
+  "model_counts": {
+    "teacher": 1543714304,
+    "student_frozen": 494032768,
+    "trainable_adapter": 1081344
+  },
+  "initial_gradient_scale": 4096.0,
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0,
+    "projections": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ]
+  },
+  "environment": {
+    "device": "NVIDIA GeForce RTX 3090",
+    "torch_cuda": "13.0",
+    "packages": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.1",
+      "huggingface-hub": "0.36.2",
+      "datasets": "4.8.5"
+    }
+  },
+  "revisions": {
+    "model_base": {
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+      "repo": "Qwen/Qwen2.5-1.5B",
+      "weight_bytes": 3087467144
+    },
+    "model_target": {
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "repo": "Qwen/Qwen2.5-1.5B-Instruct",
+      "weight_bytes": 3087467144
+    },
+    "model_draft": {
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "weight_bytes": 988097824
+    }
+  }
+}

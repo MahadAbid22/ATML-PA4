@@ -15,7 +15,9 @@ artifacts/
 /results/**/*_smoke/
 /results/**/prefix_smoke/
 /results/**/*_smoke.json
+/results/setup/checkpoint_sha256.json
 /results/setup/run_environment.json
+/docs/PA4_STUDY_GUIDE.md
 
 # Credentials and machine-local configuration.
 .env

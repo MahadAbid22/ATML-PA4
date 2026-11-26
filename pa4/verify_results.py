@@ -1,8 +1,9 @@
 """Check the saved full-run records against the required experiment counts."""
 
 import json
+import random
 
-from pa4.common import DATA, RESULTS, read_records, write_json
+from pa4.common import DATA, RESULTS, SEED, read_records, write_json
 from pa4.compression import conditions, full_hellaswag
 from pa4.kv_cache import POLICIES
 from pa4.mqar import CHECKPOINT_STEPS, CONDITIONS, SEEDS as MQAR_SEEDS
@@ -28,6 +29,27 @@ def main():
     def expect(path, got, expected):
         if got != expected:
             unexpected_counts.append({"path": path, "expected": expected, "actual": got})
+
+    def check_speed(folder, prompts):
+        primary = [(gamma, repetition, False) for gamma in (2, 4) for repetition in (0, 1)]
+        math_ids = [prompt_id for prompt_id, _, domain, _ in prompts if domain == "math"]
+        diagnostic_ids = set(random.Random(SEED).sample(math_ids, min(24, len(math_ids))))
+        for prompt_id, _, domain, _ in prompts:
+            path = f"{folder}/speed/{prompt_id}.jsonl.gz"
+            rows = check(path)
+            if rows is None:
+                continue
+            expected = primary.copy()
+            if prompt_id in diagnostic_ids:
+                expected += [(gamma, repetition, True) for gamma, repetition, _ in primary]
+            actual = [(row["gamma"], row["repetition"], row["diagnostic"]) for row in rows]
+            expect(path + " paired conditions", [list(pair) for pair in sorted(actual)],
+                   [list(pair) for pair in sorted(expected)])
+            expect(path + " prompt identity", all(row["id"] == prompt_id and row["domain"] == domain for row in rows), True)
+            expect(path + " paired generation caps", all(
+                (x["new_tokens"] == 64 and not x["eos"]) if row["diagnostic"] else 1 <= x["new_tokens"] <= 64
+                for row in rows for x in (row["spec"], row["target"])
+            ), True)
 
     task1 = "task1/full"
     check(f"{task1}/calibration.json")
@@ -97,15 +119,20 @@ def main():
         expect("task3/markov_validation.json test decisions", trial["exact"]["p_value"] >= .01 > trial["wrong_rejection_distribution"]["p_value"], True)
     check(f"{task3}/cache_validation.json")
     check(f"{task3}/teacher_pool_cost.json")
-    check(f"{task3}/off_6304_unmerged/speed_summary.json")
+    comparisons = check(f"{task3}/paired_comparisons.json")
+    if comparisons:
+        expect(f"{task3}/paired_comparisons.json within-draft strata", len(comparisons["within_draft"]), 44)
+        expect(f"{task3}/paired_comparisons.json between-draft strata", len(comparisons["between_drafts"]), 50)
     prompts = workloads()
+    unmerged = f"{task3}/off_6304_unmerged"
+    check(f"{unmerged}/speed_summary.json")
+    check_speed(unmerged, prompts[:24])
     prompt_ids = {row[0] for row in prompts}
     references = check(f"{task3}/reference_prefix_banks.jsonl.gz")
     if references is not None:
         for bank in ("teacher", "original_draft"):
             expect(f"{task3}/reference_prefix_banks.jsonl.gz {bank} prompts",
                    sorted({row["prompt_id"] for row in references if row["bank"] == bank}), sorted(prompt_ids))
-    required = {(g, r) for g in (2, 4) for r in (0, 1)}
     drafts = model_keys(False)
     banks = {"teacher", "original_draft", "exact_spec_original_gamma4", *drafts[1:]}
     original_keys = None
@@ -135,18 +162,7 @@ def main():
         if answers is not None:
             expect(folder + " answer-quality prompts", len(answers), 120)
             expect(folder + " answer-quality prompt IDs", sorted({row["id"] for row in answers}), sorted(prompt_ids))
-        diagnostic = 0
-        prompt_files = 0
-        for prompt_id, _, _, _ in prompts:
-            path = f"{folder}/speed/{prompt_id}.jsonl.gz"
-            rows = check(path)
-            if rows is not None:
-                prompt_files += 1
-                primary = sorted((row["gamma"], row["repetition"]) for row in rows if not row["diagnostic"])
-                expect(path + " primary conditions", [list(pair) for pair in primary], [list(pair) for pair in sorted(required)])
-                diagnostic += sum(row["diagnostic"] for row in rows)
-        if prompt_files == 120:
-            expect(folder + " fixed-64 timing records", diagnostic, 24 * len(required))
+        check_speed(folder, prompts)
 
     status = "incomplete" if missing or unexpected_counts else "complete"
     write_json(RESULTS / "setup" / "experiment_inventory.json", {

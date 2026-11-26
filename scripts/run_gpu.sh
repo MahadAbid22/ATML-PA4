@@ -48,5 +48,6 @@ case "$mode" in
         run pa4.speculative prefix-banks
         run pa4.distillation
         run pa4.spec_benchmark
+        run pa4.spec_analysis
         ;;
 esac

@@ -10,6 +10,13 @@
 6. Run `python -m pa4.prepare check` to verify the public selections, training arrays, and checkpoint files. The Task 3 pipeline generates the teacher, original draft, exact-speculative, and trained-draft prefix banks on the rented instance.
 7. Run `python -m pa4.prepare bundle` to package the verified data and code as `artifacts/pa4-inputs.tar.gz`. The bundle can be extracted with `tar -xzf pa4-inputs.tar.gz` and the three model snapshots transferred separately. The smaller `artifacts/pa4-code.tar.gz` can start Task 2A while larger assets transfer.
 
+The staff checkout commands are:
+
+```bash
+git clone -c core.autocrlf=false https://github.com/AbDu11aHHH/atml-pa4-datasets.git course_data
+git -C course_data checkout --detach 6a0a9ec9da7ef3d313ee3036cfec493886723644
+```
+
 The checkout at `6a0a9ec` removed `scripts/check_release_STAFF_LEGACY.py` without removing its entry from the checksum manifest. The preparation check skips that absent legacy entry and checks the remaining files and the bundled data invariants.
 
 For an exact rerun of the published results, restore `course_data/data/local_source_revisions.json` from the `source_revisions` object in `results/setup/preflight.json` before preparing data or models. This preserves the experiment's upstream dataset and checkpoint commits.
@@ -30,7 +37,19 @@ Measurements, paired per-example data, and logs go under `results/`. Model check
 
 The Task 2B curriculum chooses its switch point from the dense K=16 development curves and stores the prediction and selection record before training the intervention. Task 2C stores teacher-forced KL per answer token, full-retention controls, and the context-length, evidence-location, and distractor-count breakdowns.
 
-Run `python -m pa4.plots` to render plots from available full results. Use `--smoke` for graphs of the separate smoke results.
+Run `python -m pa4.verify_results` after copying the full results into a workspace with the prepared inputs. Run `python -m pa4.plots` to render plots from available full results. Use `--smoke` for graphs of the separate smoke results.
+
+## Saved results
+
+| Task | Measurements |
+| --- | --- |
+| 1 | `results/task1/full/` contains compression conditions, allocation evidence, held-out scores, and paired bootstraps. |
+| 2 | `results/task2/` contains exact-attention timings and gradients, all MQAR training curves and test results, and per-prompt cache-compression results. |
+| 3 | `results/task3/` contains sampler checks, distillation curves, generated prefix banks, paired latency and acceptance records, and standalone draft answer quality. |
+
+Full figures are under `results/figures/full/`. The verification inventory records expected counts and any unsupported or missing conditions.
+
+Run `python -m pa4.spec_analysis` to regenerate the Task 3 matched-draft and merged versus unmerged comparisons from the saved timing rows. Its prompt bootstrap resamples both sides of each comparison together and pools accepted and examined proposals within each resample.
 
 ## Attributions
 

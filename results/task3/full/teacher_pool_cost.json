@@ -1,0 +1,18 @@
+{
+  "generation_seconds_by_domain": {
+    "math": 356.63569528999506,
+    "short": 34.06851234397618
+  },
+  "count": 800,
+  "generated_tokens": 95817,
+  "environment": {
+    "device": "NVIDIA GeForce RTX 3090",
+    "torch_cuda": "13.0",
+    "packages": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.1",
+      "huggingface-hub": "0.36.2",
+      "datasets": "4.8.5"
+    }
+  }
+}
