@@ -1,0 +1,174 @@
+[
+  {
+    "adaptive": "P3_0.5",
+    "reference": "P2_0.5",
+    "suite": "wikitext2_test",
+    "n_paired_units": 437,
+    "resamples": 2000,
+    "intervals95": {
+      "perplexity": [
+        3645.455080665093,
+        4928.14919267413
+      ]
+    }
+  },
+  {
+    "adaptive": "P3_0.5",
+    "reference": "P2_0.5",
+    "suite": "c4_validation",
+    "n_paired_units": 177,
+    "resamples": 2000,
+    "intervals95": {
+      "perplexity": [
+        2292.1420861763017,
+        2916.878714481189
+      ]
+    }
+  },
+  {
+    "adaptive": "P3_0.5",
+    "reference": "P2_0.5",
+    "suite": "hellaswag",
+    "n_paired_units": 2000,
+    "resamples": 2000,
+    "intervals95": {
+      "acc": [
+        -0.185,
+        -0.1455
+      ],
+      "acc_norm": [
+        -0.3455,
+        -0.296
+      ]
+    }
+  },
+  {
+    "adaptive": "P3_0.75",
+    "reference": "P2_0.75",
+    "suite": "wikitext2_test",
+    "n_paired_units": 437,
+    "resamples": 2000,
+    "intervals95": {
+      "perplexity": [
+        -50586.77806700811,
+        -39424.537175335354
+      ]
+    }
+  },
+  {
+    "adaptive": "P3_0.75",
+    "reference": "P2_0.75",
+    "suite": "c4_validation",
+    "n_paired_units": 177,
+    "resamples": 2000,
+    "intervals95": {
+      "perplexity": [
+        -40172.64602370732,
+        -7082.259050515224
+      ]
+    }
+  },
+  {
+    "adaptive": "P3_0.75",
+    "reference": "P2_0.75",
+    "suite": "hellaswag",
+    "n_paired_units": 512,
+    "resamples": 2000,
+    "intervals95": {
+      "acc": [
+        -0.03515625,
+        0.017578125
+      ],
+      "acc_norm": [
+        -0.046875,
+        0.033203125
+      ]
+    }
+  },
+  {
+    "adaptive": "Q3_3",
+    "reference": "Q2_3",
+    "suite": "wikitext2_test",
+    "n_paired_units": 437,
+    "resamples": 2000,
+    "intervals95": {
+      "perplexity": [
+        -6.108748704569732,
+        -3.5541892486602835
+      ]
+    }
+  },
+  {
+    "adaptive": "Q3_3",
+    "reference": "Q2_3",
+    "suite": "c4_validation",
+    "n_paired_units": 177,
+    "resamples": 2000,
+    "intervals95": {
+      "perplexity": [
+        -3.4365545652582026,
+        -1.3345399240232736
+      ]
+    }
+  },
+  {
+    "adaptive": "Q3_3",
+    "reference": "Q2_3",
+    "suite": "hellaswag",
+    "n_paired_units": 2000,
+    "resamples": 2000,
+    "intervals95": {
+      "acc": [
+        0.007,
+        0.0315
+      ],
+      "acc_norm": [
+        0.0024875000000000006,
+        0.034
+      ]
+    }
+  },
+  {
+    "adaptive": "Q3_4",
+    "reference": "Q2_4",
+    "suite": "wikitext2_test",
+    "n_paired_units": 437,
+    "resamples": 2000,
+    "intervals95": {
+      "perplexity": [
+        0.39127415191533926,
+        0.6537327149080032
+      ]
+    }
+  },
+  {
+    "adaptive": "Q3_4",
+    "reference": "Q2_4",
+    "suite": "c4_validation",
+    "n_paired_units": 177,
+    "resamples": 2000,
+    "intervals95": {
+      "perplexity": [
+        0.36309351958322306,
+        0.6030764098588502
+      ]
+    }
+  },
+  {
+    "adaptive": "Q3_4",
+    "reference": "Q2_4",
+    "suite": "hellaswag",
+    "n_paired_units": 2000,
+    "resamples": 2000,
+    "intervals95": {
+      "acc": [
+        -0.0075,
+        0.0095
+      ],
+      "acc_norm": [
+        0.0,
+        0.0195
+      ]
+    }
+  }
+]

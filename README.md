@@ -2,7 +2,7 @@
 
 ## Prepare before starting the rental
 
-1. Use Python 3.12 and the course CUDA PyTorch environment. The local smoke tests use PyTorch 2.5.1+cu121. Install `requirements.txt` in the experiment environment. The cache APIs require Transformers 4.57.1 and Hugging Face Hub 0.36.2.
+1. Use Python 3.12 and a CUDA-enabled PyTorch environment. The cloud run uses one RTX 3090 and PyTorch 2.14.1+cu130. Install `requirements.txt` in the experiment environment. The cache APIs use Transformers 4.57.1 and Hugging Face Hub 0.36.2.
 2. Clone the staff data repository under `course_data/` and check out `6a0a9ec9da7ef3d313ee3036cfec493886723644`. Use `core.autocrlf=false` to preserve the staff checksum bytes.
 3. Run `python -m pa4.prepare public`. This validates the bundled assets, resolves public source and model revisions into `course_data/data/local_source_revisions.json`, and materializes the fixed C4, WikiText-2, HellaSwag, and GSM8K selections. Keep the lock with the generated inputs.
 4. Run `python -m pa4.mqar prepare`. This writes six deterministic staff-generator training streams for K = 4, 8, and 16 in the near and mixed regimes. Every stream contains 144,000 examples and can be reused across methods and seeds. The test and development examples, retrieval data, and short-form prompts come directly from the course repo.
@@ -11,6 +11,8 @@
 7. Run `python -m pa4.prepare bundle` to package the verified data and code as `artifacts/pa4-inputs.tar.gz`. The bundle can be extracted with `tar -xzf pa4-inputs.tar.gz` and the three model snapshots transferred separately. The smaller `artifacts/pa4-code.tar.gz` can start Task 2A while larger assets transfer.
 
 The checkout at `6a0a9ec` removed `scripts/check_release_STAFF_LEGACY.py` without removing its entry from the checksum manifest. The preparation check skips that absent legacy entry and checks the remaining files and the bundled data invariants.
+
+For an exact rerun of the published results, restore `course_data/data/local_source_revisions.json` from the `source_revisions` object in `results/setup/preflight.json` before preparing data or models. This preserves the experiment's upstream dataset and checkpoint commits.
 
 ## Launch on the GPU
 

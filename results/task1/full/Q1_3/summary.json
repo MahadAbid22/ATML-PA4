@@ -1,0 +1,1660 @@
+{
+  "environment": {
+    "device": "NVIDIA GeForce RTX 3090",
+    "torch_cuda": "13.0",
+    "packages": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.1",
+      "huggingface-hub": "0.36.2",
+      "datasets": "4.8.5"
+    }
+  },
+  "sdpa_requested": true,
+  "seed": 6304,
+  "smoke": false,
+  "name": "Q1_3",
+  "model": {
+    "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "repo": "Qwen/Qwen2.5-1.5B",
+    "weight_bytes": 3087467144
+  },
+  "quality": {
+    "wikitext2_test": {
+      "N": 50000,
+      "mean_nll": 3.7021891177749633,
+      "perplexity": 40.53594526027747
+    },
+    "c4_validation": {
+      "N": 50000,
+      "mean_nll": 3.420006581573486,
+      "perplexity": 30.56961621656369
+    },
+    "hellaswag": {
+      "acc": 0.407,
+      "acc_norm": 0.5615,
+      "N": 2000
+    }
+  },
+  "resources": {
+    "prefill": {
+      "512": {
+        "samples_ms": [
+          37.725131027400494,
+          37.81563398661092,
+          37.71809098543599,
+          37.719751009717584,
+          37.78004297055304
+        ],
+        "median_ms": 37.725131027400494,
+        "warmup": 3,
+        "peak_allocated_bytes": 3279281664,
+        "peak_reserved_bytes": 4989124608
+      },
+      "2048": {
+        "samples_ms": [
+          130.26967196492478,
+          130.5223890230991,
+          130.32306398963556,
+          130.48459799028933,
+          130.45272702584043
+        ],
+        "median_ms": 130.45272702584043,
+        "warmup": 3,
+        "peak_allocated_bytes": 3427732992,
+        "peak_reserved_bytes": 4989124608
+      }
+    },
+    "decode_start_context_tokens": 512,
+    "decode_tokens": 64,
+    "decode_samples_ms": [
+      1382.0268119452521,
+      1385.9600640134886,
+      1383.2419390091673,
+      1424.3739870144054,
+      1450.719693035353
+    ],
+    "decode_peak_allocated_bytes": 3279281664,
+    "execution": "dense FP16 reconstruction, logical sparse or packed estimate reported separately"
+  },
+  "eligible_weights": 1310195712,
+  "total_weights": 1543714304,
+  "packed_model_bytes_estimate": 989068288,
+  "effective_projection_nonzeros": 902641880,
+  "nominal_bits_per_eligible_weight": 3.0,
+  "mask_representation": null,
+  "projections": [
+    {
+      "projection": "model.layers.0.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1594299,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.0026575294323265553
+    },
+    {
+      "projection": "model.layers.0.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 272847,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.053606610745191574
+    },
+    {
+      "projection": "model.layers.0.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 262705,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.054964933544397354
+    },
+    {
+      "projection": "model.layers.0.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1658657,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.03609449788928032
+    },
+    {
+      "projection": "model.layers.0.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9591169,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.016718300059437752
+    },
+    {
+      "projection": "model.layers.0.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9527688,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.039593227207660675
+    },
+    {
+      "projection": "model.layers.0.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9595896,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.03836210444569588
+    },
+    {
+      "projection": "model.layers.1.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1639132,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.021135171875357628
+    },
+    {
+      "projection": "model.layers.1.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 275132,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.017467807978391647
+    },
+    {
+      "projection": "model.layers.1.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 268248,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.0376245453953743
+    },
+    {
+      "projection": "model.layers.1.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1659176,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05599799379706383
+    },
+    {
+      "projection": "model.layers.1.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9731952,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.008126195520162582
+    },
+    {
+      "projection": "model.layers.1.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9635969,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.03177187591791153
+    },
+    {
+      "projection": "model.layers.1.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9373058,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05498967319726944
+    },
+    {
+      "projection": "model.layers.2.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1631765,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.031039269641041756
+    },
+    {
+      "projection": "model.layers.2.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 273345,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.023916833102703094
+    },
+    {
+      "projection": "model.layers.2.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 268390,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.050044503062963486
+    },
+    {
+      "projection": "model.layers.2.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1662802,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.043378137052059174
+    },
+    {
+      "projection": "model.layers.2.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9711148,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.007754686754196882
+    },
+    {
+      "projection": "model.layers.2.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9619704,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.08745910972356796
+    },
+    {
+      "projection": "model.layers.2.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9374672,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.054033588618040085
+    },
+    {
+      "projection": "model.layers.3.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1633735,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.028630761429667473
+    },
+    {
+      "projection": "model.layers.3.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 272584,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.022621197625994682
+    },
+    {
+      "projection": "model.layers.3.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 265570,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.06297463178634644
+    },
+    {
+      "projection": "model.layers.3.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1659848,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04258735477924347
+    },
+    {
+      "projection": "model.layers.3.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9671630,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.007770498748868704
+    },
+    {
+      "projection": "model.layers.3.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9624276,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.09445753693580627
+    },
+    {
+      "projection": "model.layers.3.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9419038,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.054284002631902695
+    },
+    {
+      "projection": "model.layers.4.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1639888,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.033215127885341644
+    },
+    {
+      "projection": "model.layers.4.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 274810,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.02958405576646328
+    },
+    {
+      "projection": "model.layers.4.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 270704,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.06095848232507706
+    },
+    {
+      "projection": "model.layers.4.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1664413,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.045746996998786926
+    },
+    {
+      "projection": "model.layers.4.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9619765,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.009022954851388931
+    },
+    {
+      "projection": "model.layers.4.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9594778,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.07385090738534927
+    },
+    {
+      "projection": "model.layers.4.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9431356,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05049009248614311
+    },
+    {
+      "projection": "model.layers.5.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1593588,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.03344256430864334
+    },
+    {
+      "projection": "model.layers.5.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 259241,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.033868324011564255
+    },
+    {
+      "projection": "model.layers.5.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 255800,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.061308667063713074
+    },
+    {
+      "projection": "model.layers.5.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1653651,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.06808692961931229
+    },
+    {
+      "projection": "model.layers.5.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9689854,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.007686926051974297
+    },
+    {
+      "projection": "model.layers.5.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9616254,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.0862511396408081
+    },
+    {
+      "projection": "model.layers.5.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9419112,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04751141369342804
+    },
+    {
+      "projection": "model.layers.6.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1580179,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.02832062356173992
+    },
+    {
+      "projection": "model.layers.6.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 261441,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.035185202956199646
+    },
+    {
+      "projection": "model.layers.6.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 255048,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.08286300301551819
+    },
+    {
+      "projection": "model.layers.6.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1644827,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04789561778306961
+    },
+    {
+      "projection": "model.layers.6.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9652104,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.016415497288107872
+    },
+    {
+      "projection": "model.layers.6.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9579222,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.0634305477142334
+    },
+    {
+      "projection": "model.layers.6.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9459812,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04515780508518219
+    },
+    {
+      "projection": "model.layers.7.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1639614,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.031757909804582596
+    },
+    {
+      "projection": "model.layers.7.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 272742,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.023571260273456573
+    },
+    {
+      "projection": "model.layers.7.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 266654,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.06549152731895447
+    },
+    {
+      "projection": "model.layers.7.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1653149,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.052799224853515625
+    },
+    {
+      "projection": "model.layers.7.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9599111,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.019166555255651474
+    },
+    {
+      "projection": "model.layers.7.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9495988,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.06104239448904991
+    },
+    {
+      "projection": "model.layers.7.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9317809,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04584186151623726
+    },
+    {
+      "projection": "model.layers.8.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1605518,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04072586074471474
+    },
+    {
+      "projection": "model.layers.8.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 268238,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.024386096745729446
+    },
+    {
+      "projection": "model.layers.8.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 265602,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05265829339623451
+    },
+    {
+      "projection": "model.layers.8.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1637934,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05846969410777092
+    },
+    {
+      "projection": "model.layers.8.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9654342,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.017374437302350998
+    },
+    {
+      "projection": "model.layers.8.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9570452,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.06133483350276947
+    },
+    {
+      "projection": "model.layers.8.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9432833,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.042843047529459
+    },
+    {
+      "projection": "model.layers.9.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1628575,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04420580342411995
+    },
+    {
+      "projection": "model.layers.9.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 268520,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.02719164825975895
+    },
+    {
+      "projection": "model.layers.9.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 267707,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04799284785985947
+    },
+    {
+      "projection": "model.layers.9.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1660889,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05574262887239456
+    },
+    {
+      "projection": "model.layers.9.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9635350,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.01947754994034767
+    },
+    {
+      "projection": "model.layers.9.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9558103,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05779242888092995
+    },
+    {
+      "projection": "model.layers.9.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9403479,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04409308731555939
+    },
+    {
+      "projection": "model.layers.10.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1635750,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.03705710917711258
+    },
+    {
+      "projection": "model.layers.10.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 262463,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.02353833243250847
+    },
+    {
+      "projection": "model.layers.10.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 255122,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04850463941693306
+    },
+    {
+      "projection": "model.layers.10.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1660963,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.07617513835430145
+    },
+    {
+      "projection": "model.layers.10.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9605926,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.018389834091067314
+    },
+    {
+      "projection": "model.layers.10.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9533872,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05803561583161354
+    },
+    {
+      "projection": "model.layers.10.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9332727,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.045006949454545975
+    },
+    {
+      "projection": "model.layers.11.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1624644,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.040880464017391205
+    },
+    {
+      "projection": "model.layers.11.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 266452,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.021591175347566605
+    },
+    {
+      "projection": "model.layers.11.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 260827,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05196524038910866
+    },
+    {
+      "projection": "model.layers.11.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1657921,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.06059594452381134
+    },
+    {
+      "projection": "model.layers.11.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9570229,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.014812584035098553
+    },
+    {
+      "projection": "model.layers.11.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9502044,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05800126492977142
+    },
+    {
+      "projection": "model.layers.11.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9403461,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04378015175461769
+    },
+    {
+      "projection": "model.layers.12.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1623426,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.043434325605630875
+    },
+    {
+      "projection": "model.layers.12.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 265568,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.03155914694070816
+    },
+    {
+      "projection": "model.layers.12.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 266070,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04273223876953125
+    },
+    {
+      "projection": "model.layers.12.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1656747,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.07039351016283035
+    },
+    {
+      "projection": "model.layers.12.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9511970,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.018287822604179382
+    },
+    {
+      "projection": "model.layers.12.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9475217,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05689438804984093
+    },
+    {
+      "projection": "model.layers.12.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9261244,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04826461523771286
+    },
+    {
+      "projection": "model.layers.13.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1626515,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.03930925950407982
+    },
+    {
+      "projection": "model.layers.13.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 271409,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.023218093439936638
+    },
+    {
+      "projection": "model.layers.13.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 261585,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04239484295248985
+    },
+    {
+      "projection": "model.layers.13.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1657768,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04925781860947609
+    },
+    {
+      "projection": "model.layers.13.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9542311,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.020101692527532578
+    },
+    {
+      "projection": "model.layers.13.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9476887,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05535691976547241
+    },
+    {
+      "projection": "model.layers.13.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9380181,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04746526852250099
+    },
+    {
+      "projection": "model.layers.14.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1581858,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05244367569684982
+    },
+    {
+      "projection": "model.layers.14.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 266776,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.02968621626496315
+    },
+    {
+      "projection": "model.layers.14.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 258296,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05183650553226471
+    },
+    {
+      "projection": "model.layers.14.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1650887,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.08279596269130707
+    },
+    {
+      "projection": "model.layers.14.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9495789,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.020189693197607994
+    },
+    {
+      "projection": "model.layers.14.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9457804,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.057691749185323715
+    },
+    {
+      "projection": "model.layers.14.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9195015,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04513278603553772
+    },
+    {
+      "projection": "model.layers.15.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1617935,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.008285148069262505
+    },
+    {
+      "projection": "model.layers.15.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 264439,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.02439931593835354
+    },
+    {
+      "projection": "model.layers.15.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 258452,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.049479905515909195
+    },
+    {
+      "projection": "model.layers.15.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1654850,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.08531247079372406
+    },
+    {
+      "projection": "model.layers.15.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9461118,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.020012466236948967
+    },
+    {
+      "projection": "model.layers.15.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9440943,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05839880555868149
+    },
+    {
+      "projection": "model.layers.15.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9315360,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.048805590718984604
+    },
+    {
+      "projection": "model.layers.16.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1620295,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05021427571773529
+    },
+    {
+      "projection": "model.layers.16.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 263527,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.025097085162997246
+    },
+    {
+      "projection": "model.layers.16.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 264298,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05289318412542343
+    },
+    {
+      "projection": "model.layers.16.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1641661,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.09161219000816345
+    },
+    {
+      "projection": "model.layers.16.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9434443,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.022513939067721367
+    },
+    {
+      "projection": "model.layers.16.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9393116,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.06412949413061142
+    },
+    {
+      "projection": "model.layers.16.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9319571,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04962111636996269
+    },
+    {
+      "projection": "model.layers.17.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1628647,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04371568188071251
+    },
+    {
+      "projection": "model.layers.17.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 269263,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.02447580359876156
+    },
+    {
+      "projection": "model.layers.17.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 260784,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.055686868727207184
+    },
+    {
+      "projection": "model.layers.17.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1650501,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05813547968864441
+    },
+    {
+      "projection": "model.layers.17.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9436441,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.021962620317935944
+    },
+    {
+      "projection": "model.layers.17.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9408038,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.0637354850769043
+    },
+    {
+      "projection": "model.layers.17.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9346054,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.050686560571193695
+    },
+    {
+      "projection": "model.layers.18.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1624760,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.0495118610560894
+    },
+    {
+      "projection": "model.layers.18.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 270725,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.027612214908003807
+    },
+    {
+      "projection": "model.layers.18.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 268660,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05382981151342392
+    },
+    {
+      "projection": "model.layers.18.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1648711,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.07200851291418076
+    },
+    {
+      "projection": "model.layers.18.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9368179,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.023685967549681664
+    },
+    {
+      "projection": "model.layers.18.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9365370,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.06029919907450676
+    },
+    {
+      "projection": "model.layers.18.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9283289,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05380338802933693
+    },
+    {
+      "projection": "model.layers.19.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1611106,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05311892181634903
+    },
+    {
+      "projection": "model.layers.19.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 268123,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.029277415946125984
+    },
+    {
+      "projection": "model.layers.19.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 233712,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.07862617820501328
+    },
+    {
+      "projection": "model.layers.19.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1647252,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.0790773332118988
+    },
+    {
+      "projection": "model.layers.19.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9314221,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.02123315818607807
+    },
+    {
+      "projection": "model.layers.19.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9310191,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.059630386531353
+    },
+    {
+      "projection": "model.layers.19.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9079117,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05183596536517143
+    },
+    {
+      "projection": "model.layers.20.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1549694,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.06598445773124695
+    },
+    {
+      "projection": "model.layers.20.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 268835,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.02585587091743946
+    },
+    {
+      "projection": "model.layers.20.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 239810,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.07606375962495804
+    },
+    {
+      "projection": "model.layers.20.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1652232,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.06457088887691498
+    },
+    {
+      "projection": "model.layers.20.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9497034,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.022346729412674904
+    },
+    {
+      "projection": "model.layers.20.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9520634,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05726281553506851
+    },
+    {
+      "projection": "model.layers.20.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9406550,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05048519745469093
+    },
+    {
+      "projection": "model.layers.21.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1589868,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.06343058496713638
+    },
+    {
+      "projection": "model.layers.21.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 270930,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.029114708304405212
+    },
+    {
+      "projection": "model.layers.21.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 259549,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.09628260880708694
+    },
+    {
+      "projection": "model.layers.21.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1635582,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.042250897735357285
+    },
+    {
+      "projection": "model.layers.21.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9411689,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.02036145143210888
+    },
+    {
+      "projection": "model.layers.21.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9449706,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05437115952372551
+    },
+    {
+      "projection": "model.layers.21.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9315665,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.050929825752973557
+    },
+    {
+      "projection": "model.layers.22.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1576847,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.06609654426574707
+    },
+    {
+      "projection": "model.layers.22.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 265086,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.033570025116205215
+    },
+    {
+      "projection": "model.layers.22.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 210308,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.08935478329658508
+    },
+    {
+      "projection": "model.layers.22.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1647988,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05283702164888382
+    },
+    {
+      "projection": "model.layers.22.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9393737,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.019639326259493828
+    },
+    {
+      "projection": "model.layers.22.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9421159,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.055898334830999374
+    },
+    {
+      "projection": "model.layers.22.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9332908,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04671579971909523
+    },
+    {
+      "projection": "model.layers.23.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1549271,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.08095637708902359
+    },
+    {
+      "projection": "model.layers.23.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 260140,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.038376789540052414
+    },
+    {
+      "projection": "model.layers.23.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 195440,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.09012797474861145
+    },
+    {
+      "projection": "model.layers.23.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1645388,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.08048167079687119
+    },
+    {
+      "projection": "model.layers.23.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9544796,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.018173467367887497
+    },
+    {
+      "projection": "model.layers.23.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9525001,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.057713717222213745
+    },
+    {
+      "projection": "model.layers.23.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9481624,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04310951381921768
+    },
+    {
+      "projection": "model.layers.24.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1538608,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.07342670112848282
+    },
+    {
+      "projection": "model.layers.24.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 258805,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.036163706332445145
+    },
+    {
+      "projection": "model.layers.24.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 201877,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.06853010505437851
+    },
+    {
+      "projection": "model.layers.24.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1650579,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05923937261104584
+    },
+    {
+      "projection": "model.layers.24.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9652313,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.019998811185359955
+    },
+    {
+      "projection": "model.layers.24.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9637715,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05445408448576927
+    },
+    {
+      "projection": "model.layers.24.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9613460,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.043254248797893524
+    },
+    {
+      "projection": "model.layers.25.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1532628,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.0891655683517456
+    },
+    {
+      "projection": "model.layers.25.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 261215,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.03787095099687576
+    },
+    {
+      "projection": "model.layers.25.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 217550,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.046926677227020264
+    },
+    {
+      "projection": "model.layers.25.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1654604,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05935753881931305
+    },
+    {
+      "projection": "model.layers.25.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9655571,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.024569423869252205
+    },
+    {
+      "projection": "model.layers.25.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9630872,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.05124368146061897
+    },
+    {
+      "projection": "model.layers.25.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9625832,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04441359266638756
+    },
+    {
+      "projection": "model.layers.26.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1528442,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.0712498351931572
+    },
+    {
+      "projection": "model.layers.26.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 251797,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.03710932657122612
+    },
+    {
+      "projection": "model.layers.26.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 237792,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04325656592845917
+    },
+    {
+      "projection": "model.layers.26.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1652408,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.07225536555051804
+    },
+    {
+      "projection": "model.layers.26.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9654263,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.026980072259902954
+    },
+    {
+      "projection": "model.layers.26.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9634053,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.046727243810892105
+    },
+    {
+      "projection": "model.layers.26.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9616605,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.048442721366882324
+    },
+    {
+      "projection": "model.layers.27.self_attn.q_proj",
+      "numel": 2359296,
+      "nonzeros": 1517641,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.06654725968837738
+    },
+    {
+      "projection": "model.layers.27.self_attn.k_proj",
+      "numel": 393216,
+      "nonzeros": 253458,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.03340591862797737
+    },
+    {
+      "projection": "model.layers.27.self_attn.v_proj",
+      "numel": 393216,
+      "nonzeros": 231514,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04483362287282944
+    },
+    {
+      "projection": "model.layers.27.self_attn.o_proj",
+      "numel": 2359296,
+      "nonzeros": 1650864,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.057992856949567795
+    },
+    {
+      "projection": "model.layers.27.mlp.gate_proj",
+      "numel": 13762560,
+      "nonzeros": 9632320,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.021227722987532616
+    },
+    {
+      "projection": "model.layers.27.mlp.up_proj",
+      "numel": 13762560,
+      "nonzeros": 9593255,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.04210511967539787
+    },
+    {
+      "projection": "model.layers.27.mlp.down_proj",
+      "numel": 13762560,
+      "nonzeros": 9246601,
+      "assigned_zeros": null,
+      "assigned_bits": 3,
+      "calibration_relative_mse": 0.025230657309293747
+    }
+  ],
+  "compression_seconds": 0.6460128669859841,
+  "quant_group": 128,
+  "quant_scale": "fp16, ties to even",
+  "quant_zero_point": "uint8",
+  "hellaswag_task": "lm-evaluation-harness v0.4.9 / HellaSwag task v1.0"
+}
