@@ -100,6 +100,11 @@ def main():
     check(f"{task3}/off_6304_unmerged/speed_summary.json")
     prompts = workloads()
     prompt_ids = {row[0] for row in prompts}
+    references = check(f"{task3}/reference_prefix_banks.jsonl.gz")
+    if references is not None:
+        for bank in ("teacher", "original_draft"):
+            expect(f"{task3}/reference_prefix_banks.jsonl.gz {bank} prompts",
+                   sorted({row["prompt_id"] for row in references if row["bank"] == bank}), sorted(prompt_ids))
     required = {(g, r) for g in (2, 4) for r in (0, 1)}
     drafts = model_keys(False)
     banks = {"teacher", "original_draft", "exact_spec_original_gamma4", *drafts[1:]}

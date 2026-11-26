@@ -374,6 +374,8 @@ def main():
         original_bank = RESULTS / "task3" / "prefix_smoke" / "prefix_banks_locked.jsonl.gz"
     active_ids = {row[0] for row in prompts}
     banks = [row for row in read_records(original_bank) if row["prompt_id"] in active_ids]
+    if not args.smoke:
+        write_records(root / "reference_prefix_banks.jsonl.gz", banks)
     for path in sorted((root / "prefix_banks").glob("*.jsonl.gz")):
         banks += read_records(path)
     domain_by_id = {prompt_id: domain for prompt_id, _, domain, _ in workloads()}
