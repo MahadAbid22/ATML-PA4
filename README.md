@@ -26,6 +26,8 @@ Run `python -m pa4.attention --smoke`, `python -m pa4.mqar train --smoke`, and `
 
 Measurements, paired per-example data, and logs go under `results/`. Model checkpoints and derived adapters go under `checkpoints/`. The attention benchmark records the PyTorch dispatcher and CUDA measurements. Weight compression uses dense FP16 execution for quality and runtime and reports separately calculated packed storage. KV quantization uses actual integer payload packing and dequantizes before ordinary Qwen SDPA.
 
+The Task 2B curriculum chooses its switch point from the dense K=16 development curves and stores the prediction and selection record before training the intervention. Task 2C stores teacher-forced KL per answer token, full-retention controls, and the context-length, evidence-location, and distractor-count breakdowns.
+
 Run `python -m pa4.plots` to render plots from available full results. Use `--smoke` for graphs of the separate smoke results.
 
 ## Attributions

@@ -54,6 +54,7 @@ def main():
     sweep = check("task2/mqar_sweep.json")
     if sweep is not None:
         expect("task2/mqar_sweep.json rows", len(sweep), 16)
+    check("task2/mqar_intervention_plan.json")
     for method, k, regime in CONDITIONS:
         for seed in MQAR_SEEDS:
             path = f"task2/mqar/{method}_K{k}_{regime}_{seed}.json"
@@ -61,7 +62,9 @@ def main():
             if row:
                 expect(path + " updates", row["steps"], 4500)
                 expect(path + " development checkpoints", [x["step"] for x in row["development"]], list(CHECKPOINT_STEPS))
-    check("task2/kv/summary.json")
+    kv = check("task2/kv/summary.json")
+    if kv:
+        expect("task2/kv/summary.json factorial rows", len(kv.get("cells", [])), 18 * len(POLICIES))
     systems = check("task2/kv/systems.json")
     if systems is not None:
         expect("task2/kv/systems.json rows", len(systems), 2 * 2 * len(POLICIES))

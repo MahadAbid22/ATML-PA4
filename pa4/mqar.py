@@ -1,6 +1,7 @@
 """Task 2B associative-recall training and inference sweeps."""
 
 import argparse
+import json
 import time
 from concurrent.futures import ProcessPoolExecutor
 from itertools import product
@@ -208,12 +209,49 @@ def evaluate(model, data, kind, mask, device, precision, save_examples=False):
     return summary
 
 
+def curriculum_plan(folder, smoke):
+    plan = {"comparator": "dense K16 mixed", "extra_state_bytes": 0,
+            "attention_pairs_all_heads": HEADS * 256 * 257 // 2,
+            "prediction": "Faster acquisition of near recall, with possible delay in far recall"}
+    if smoke:
+        return plan | {"near_updates": 1500, "mixed_updates": 3000}
+    candidates = (500, 1000, 1500)
+    candidate_scores = dict.fromkeys(candidates, 0.0)
+    evidence = []
+    for seed in SEEDS:
+        accuracies = {}
+        for training_regime in ("near", "mixed"):
+            path = folder / f"dense_K16_{training_regime}_{seed}.json"
+            rows = json.loads(path.read_text(encoding="utf-8"))["development"]
+            for row in rows:
+                if row["step"] in candidates:
+                    score = next(x for x in row["evaluation"] if x["K"] == 16 and x["regime"] == "near")
+                    accuracies[training_regime, row["step"]] = score["correct"] / score["count"]
+        for step in candidates:
+            near_only = accuracies["near", step]
+            mixed = accuracies["mixed", step]
+            candidate_scores[step] += (near_only - mixed) / len(SEEDS)
+            evidence.append({"seed": seed, "step": step, "near_only_accuracy": near_only, "mixed_accuracy": mixed})
+    near = max(candidates, key=candidate_scores.__getitem__)
+    return plan | {"near_updates": near, "mixed_updates": UPDATES - near,
+                   "rule": "Maximize the near-development advantage of the dense near-only control over the dense mixed model across matched seeds. Break ties with the earlier checkpoint.",
+                   "candidate_mean_advantages": candidate_scores, "baseline_development": evidence}
+
+
 def train_one(kind, k, regime, seed, device, smoke, development, test):
     folder = RESULTS / "task2" / ("mqar_smoke" if smoke else "mqar")
     name = f"{kind}_K{k}_{regime}_{seed}"
     path = folder / f"{name}.json"
     if path.exists():
         return
+    intervention = None
+    if kind == "curriculum":
+        saved_plan = folder.parent / ("mqar_intervention_smoke.json" if smoke else "mqar_intervention_plan.json")
+        if saved_plan.exists():
+            intervention = json.loads(saved_plan.read_text(encoding="utf-8"))
+        else:
+            intervention = curriculum_plan(folder, smoke)
+            write_json(saved_plan, intervention)
     torch.manual_seed(seed)
     model = RecallModel().to(device)
     implementation = "dense" if kind == "curriculum" else kind
@@ -235,7 +273,7 @@ def train_one(kind, k, regime, seed, device, smoke, development, test):
         lr_factor = step / 200 if step <= 200 else 1 - .85 * (step - 200) / (UPDATES - 200)
         optimizer.param_groups[0]["lr"] = 8e-4 * lr_factor
         batch = slice((step - 1) * BATCH, step * BATCH)
-        dataset = near if near is not None and step <= 1500 else stream
+        dataset = near if near is not None and step <= intervention["near_updates"] else stream
         tokens, queries, targets = (array[batch].long() for array in dataset)
         optimizer.zero_grad(set_to_none=True)
         with torch.autocast(device.type, dtype=precision, enabled=device.type == "cuda"):
@@ -272,18 +310,8 @@ def train_one(kind, k, regime, seed, device, smoke, development, test):
               "loss_by_update": torch.stack(curve).tolist(), "development": dev_curve,
               "final_test": test_result, "test_time_mask_control": mask_control,
               "checkpoint": str(checkpoint.relative_to(ROOT)), "environment": device_metadata(device)}
-    if kind == "curriculum":
-        import json
-
-        baseline = folder / f"dense_K16_mixed_{seed}.json"
-        early = None if smoke or not baseline.exists() else json.loads(
-            baseline.read_text(encoding="utf-8"),
-        )["development"][0]
-        result["intervention"] = {"near_updates": 1500, "mixed_updates": 3000, "extra_state_bytes": 0,
-                                  "comparator": "dense K16 mixed", "comparison_seed": seed,
-                                  "rule": "fixed near-to-mixed ordering; evaluate the early baseline development curve before interpretation",
-                                  "prediction": "Faster acquisition of near recall, with possible delay in far recall",
-                                  "initial_baseline_development": early}
+    if intervention is not None:
+        result["intervention"] = intervention
     write_json(path, result)
 
 
