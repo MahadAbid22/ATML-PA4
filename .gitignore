@@ -1,0 +1,25 @@
+.venv/
+.cache/
+__pycache__/
+course_data/
+models/
+checkpoints/
+artifacts/
+*.tmp
+
+# Local validation, logs, and instance-specific identifiers.
+/results/planning/
+/results/logs/
+/results/figures/smoke/
+/results/**/smoke/
+/results/**/*_smoke/
+/results/**/prefix_smoke/
+/results/**/*_smoke.json
+/results/setup/run_environment.json
+
+# Credentials and machine-local configuration.
+.env
+.env.*
+*.key
+*.pem
+.ipynb_checkpoints/
