@@ -1,0 +1,70 @@
+{
+  "comparator": "dense K16 mixed",
+  "extra_state_bytes": 0,
+  "attention_pairs_all_heads": 131584,
+  "prediction": "Faster acquisition of near recall, with possible delay in far recall",
+  "near_updates": 1500,
+  "mixed_updates": 3000,
+  "rule": "Maximize the near-development advantage of the dense near-only control over the dense mixed model across matched seeds. Break ties with the earlier checkpoint.",
+  "candidate_mean_advantages": {
+    "500": 0.007893880208333332,
+    "1000": 0.052164713541666664,
+    "1500": 0.9370930989583334
+  },
+  "baseline_development": [
+    {
+      "seed": 6304,
+      "step": 500,
+      "near_only_accuracy": 0.06787109375,
+      "mixed_accuracy": 0.0615234375
+    },
+    {
+      "seed": 6304,
+      "step": 1000,
+      "near_only_accuracy": 0.08642578125,
+      "mixed_accuracy": 0.069091796875
+    },
+    {
+      "seed": 6304,
+      "step": 1500,
+      "near_only_accuracy": 0.99951171875,
+      "mixed_accuracy": 0.063720703125
+    },
+    {
+      "seed": 6305,
+      "step": 500,
+      "near_only_accuracy": 0.076171875,
+      "mixed_accuracy": 0.063720703125
+    },
+    {
+      "seed": 6305,
+      "step": 1000,
+      "near_only_accuracy": 0.181396484375,
+      "mixed_accuracy": 0.068115234375
+    },
+    {
+      "seed": 6305,
+      "step": 1500,
+      "near_only_accuracy": 1.0,
+      "mixed_accuracy": 0.062744140625
+    },
+    {
+      "seed": 6306,
+      "step": 500,
+      "near_only_accuracy": 0.06689453125,
+      "mixed_accuracy": 0.06201171875
+    },
+    {
+      "seed": 6306,
+      "step": 1000,
+      "near_only_accuracy": 0.087158203125,
+      "mixed_accuracy": 0.061279296875
+    },
+    {
+      "seed": 6306,
+      "step": 1500,
+      "near_only_accuracy": 0.999755859375,
+      "mixed_accuracy": 0.0615234375
+    }
+  ]
+}
